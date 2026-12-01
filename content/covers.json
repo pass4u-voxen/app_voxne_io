@@ -71,6 +71,15 @@
     "photographerUrl": "https://unsplash.com/@silverkblack?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/people-talking-at-cafe-wooden-table-_9rMpg5aI8k?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "dakuten-and-handakuten": {
+    "query": "hiragana worksheet pencil",
+    "id": "X08CpWnZtWY",
+    "raw": "https://images.unsplash.com/photo-1667687435942-4fdff73a3ed6",
+    "alt": "a pencil with a yellow tip",
+    "photographer": "Daniel Shapiro",
+    "photographerUrl": "https://unsplash.com/@dshap?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-pencil-with-a-yellow-tip-X08CpWnZtWY?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "does-writing-help-you-learn-japanese": {
     "query": "notebook pencil study desk",
     "id": "6e7F96dBlAA",
