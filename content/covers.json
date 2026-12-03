@@ -332,6 +332,15 @@
     "photographerUrl": "https://unsplash.com/@kellysikkema?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/brown-pencil-on-white-surface-O5XJoxrYbQo?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "mindful-coloring": {
+    "query": "coloring book window daylight",
+    "id": "r8r2I7FsaIE",
+    "raw": "https://images.unsplash.com/photo-1563693998336-93c10e5d8f91",
+    "alt": "A monstera plant casting shadows from a window onto a white wall",
+    "photographer": "Amel Majanovic",
+    "photographerUrl": "https://unsplash.com/@just_amelo?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/monstera-plant-shadows-on-white-wall-r8r2I7FsaIE?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "paint-by-numbers-app": {
     "query": "watercolor palette paintbrush paper",
     "id": "kzOQMBAgqCo",
