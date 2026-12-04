@@ -377,6 +377,15 @@
     "photographerUrl": "https://unsplash.com/@sixteenmilesout?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/white-ceramic-mug-on-book-page-8V7FDd4NcnE?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "small-tsu-in-japanese": {
+    "query": "postage stamps envelope desk",
+    "id": "4dHLTZNNDAQ",
+    "raw": "https://images.unsplash.com/photo-1648994605536-10633d3e0886",
+    "alt": "a piece of paper with a stamp on it",
+    "photographer": "Valeria Reverdo",
+    "photographerUrl": "https://unsplash.com/@lereverdo?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-piece-of-paper-with-a-stamp-on-it-4dHLTZNNDAQ?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "virtual-travel-ideas": {
     "query": "globe map coffee table",
     "id": "5o34qOu9oQs",
