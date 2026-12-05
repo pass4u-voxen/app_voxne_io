@@ -573,7 +573,7 @@
               "kw": "Korean syllable blocks",
               "type": "info",
               "priority": 2,
-              "status": "queued",
+              "status": "used",
               "angle": "how consonants and vowels stack into blocks, with the main block shapes"
             }
           ]
