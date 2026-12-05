@@ -323,6 +323,15 @@
     "photographerUrl": "https://unsplash.com/@kellysikkema?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/space-gray-ipad-with-apple-pencil-with-white-and-black-pinstriped-background-4xHgz_ZllQs?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "korean-syllable-blocks": {
+    "query": "wooden letter tiles table",
+    "id": "1bTDrEEhqig",
+    "raw": "https://images.unsplash.com/photo-1572033469469-e01521f4ed95",
+    "alt": "Feminist text",
+    "photographer": "Jen Theodore",
+    "photographerUrl": "https://unsplash.com/@jentheodore?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/feminist-text-1bTDrEEhqig?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "learn-hangul-by-writing": {
     "query": "pencil grid notebook desk",
     "id": "O5XJoxrYbQo",
