@@ -359,6 +359,15 @@
     "photographerUrl": "https://unsplash.com/@just_amelo?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/monstera-plant-shadows-on-white-wall-r8r2I7FsaIE?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "most-beautiful-cities-in-the-world": {
+    "query": "colorful hillside houses harbor",
+    "id": "ndYBXkVPeeE",
+    "raw": "https://images.unsplash.com/photo-1773234342884-99ae6db6d514",
+    "alt": "Colorful buildings line a harbor with boats in italy",
+    "photographer": "Domenico Adornato",
+    "photographerUrl": "https://unsplash.com/@domix_629?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/colorful-buildings-line-a-harbor-with-boats-in-italy-ndYBXkVPeeE?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "paint-by-numbers-app": {
     "query": "watercolor palette paintbrush paper",
     "id": "kzOQMBAgqCo",
