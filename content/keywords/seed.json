@@ -59,6 +59,27 @@
               "priority": 2,
               "status": "used",
               "angle": "low-noise, low-pressure hobbies and how to pick one that fits your evenings"
+            },
+            {
+              "kw": "cozy winter activities",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "seasonal (Dec-Feb): slow, warm at-home activities; no medical claims"
+            },
+            {
+              "kw": "how to beat the winter blues",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "everyday mood lifters for dark months; YMYL -> draft:true, no clinical claims, suggest professional help for persistent low mood"
+            },
+            {
+              "kw": "relaxing art activities for adults",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "low-skill creative activities (coloring, doodling, collage) that are calming, not 'art therapy'"
             }
           ]
         },
@@ -185,6 +206,27 @@
               "priority": 3,
               "status": "used",
               "angle": "cities loved for specific, visual reasons (light, color, streets), not a generic top list"
+            },
+            {
+              "kw": "travel journal ideas",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "how to keep/revive a travel journal: prompts, layouts, sketching, ticket stubs"
+            },
+            {
+              "kw": "Christmas markets in Europe",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "seasonal (Nov-Dec): famous markets and what makes each special; facts must be accurate"
+            },
+            {
+              "kw": "rainy day activities for adults",
+              "type": "info",
+              "priority": 3,
+              "status": "queued",
+              "angle": "indoor ideas for a gray day, travel-from-home angle"
             }
           ]
         }
@@ -420,6 +462,27 @@
               "priority": 2,
               "status": "used",
               "angle": "what っ does (double consonant), how to read, write and romanize it"
+            },
+            {
+              "kw": "small ya yu yo in Japanese",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "yōon (きゃ しゅ ちょ): how to write the small kana, size/position, reading rules"
+            },
+            {
+              "kw": "long vowels in Japanese",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "chōon: おう/えい in hiragana vs ー in katakana, how to write and read them"
+            },
+            {
+              "kw": "how to write your name in Japanese",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "transcribing foreign names into katakana step by step, common sound mappings"
             }
           ]
         },
@@ -456,6 +519,27 @@
               "priority": 2,
               "status": "used",
               "angle": "stroke-order rules and radicals for a first set of kanji"
+            },
+            {
+              "kw": "Japanese numbers",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "ichi-ni-san, kanji numerals 一〜十 with stroke order, counting quirks (4/7/9)"
+            },
+            {
+              "kw": "kanji radicals",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "what radicals are, the most common ones, how they make kanji easier to write and remember"
+            },
+            {
+              "kw": "how to type in Japanese",
+              "type": "info",
+              "priority": 3,
+              "status": "queued",
+              "angle": "romaji input, IME conversion to kana/kanji, typing small kana and long vowels"
             }
           ]
         }
@@ -575,6 +659,34 @@
               "priority": 2,
               "status": "used",
               "angle": "how consonants and vowels stack into blocks, with the main block shapes"
+            },
+            {
+              "kw": "Korean vowels",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "the 10 basic vowels: shapes from heaven/earth/person strokes, stroke order, how to write each"
+            },
+            {
+              "kw": "Korean consonants",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "14 basic consonants: shape logic (mouth/tongue), stroke order, sound by position"
+            },
+            {
+              "kw": "Korean compound vowels",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "ㅐ ㅔ ㅘ ㅝ ㅚ ㅟ ㅢ etc: how they combine, writing order, what merges in modern speech"
+            },
+            {
+              "kw": "Korean handwriting vs font",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "why handwritten ㅈ ㅊ ㅎ ㅅ look different from print; how natives actually write"
             }
           ]
         },
@@ -603,6 +715,20 @@
               "status": "skipped",
               "angle": "app comparison for writing",
               "skipReason": "near-duplicate of an existing post"
+            },
+            {
+              "kw": "Korean numbers",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "native vs Sino-Korean systems, when to use which, writing them out"
+            },
+            {
+              "kw": "how to type in Korean",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "2-set (dubeolsik) keyboard layout and how typing builds syllable blocks"
             }
           ]
         }
