@@ -422,6 +422,15 @@
     "photographerUrl": "https://unsplash.com/@lereverdo?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/a-piece-of-paper-with-a-stamp-on-it-4dHLTZNNDAQ?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "small-ya-yu-yo-in-japanese": {
+    "query": "train station platform morning",
+    "id": "coPo5pP00Fk",
+    "raw": "https://images.unsplash.com/photo-1694816601757-5aeff1b1ae90",
+    "alt": "a man standing on a platform next to a train",
+    "photographer": "Ethan Hansen",
+    "photographerUrl": "https://unsplash.com/@farewell_ladmin?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-man-standing-on-a-platform-next-to-a-train-coPo5pP00Fk?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "virtual-travel-ideas": {
     "query": "globe map coffee table",
     "id": "5o34qOu9oQs",
