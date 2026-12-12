@@ -44,6 +44,15 @@
     "photographerUrl": "https://unsplash.com/@kellysikkema?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/white-spiral-notebook-beside-white-pen-0KE2UZWeV2Q?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "christmas-markets-in-europe": {
+    "query": "christmas market stalls lights",
+    "id": "OEBeLcrzlaw",
+    "raw": "https://images.unsplash.com/photo-1544212415-85fec3f52087",
+    "alt": "carousel with string lights",
+    "photographer": "cmophoto.net",
+    "photographerUrl": "https://unsplash.com/@cmophoto?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/carousel-with-string-lights-OEBeLcrzlaw?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "coloring-apps-for-adults": {
     "query": "colored pencils watercolor sketchbook",
     "id": "eJCxHeAk76k",
