@@ -671,7 +671,7 @@
               "kw": "Korean consonants",
               "type": "info",
               "priority": 1,
-              "status": "queued",
+              "status": "used",
               "angle": "14 basic consonants: shape logic (mouth/tongue), stroke order, sound by position"
             },
             {
