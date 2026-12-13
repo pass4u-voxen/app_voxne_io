@@ -323,6 +323,15 @@
     "photographerUrl": "https://unsplash.com/@atluminon?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/a-building-with-graffiti-written-on-the-windows-ETUmr6GeEqM?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "korean-consonants": {
+    "query": "hangul textbook pencil",
+    "id": "g59r724bayQ",
+    "raw": "https://images.unsplash.com/photo-1559311648-addd6af95dd4",
+    "alt": "black pencil on white surface",
+    "photographer": "Kelly Sikkema",
+    "photographerUrl": "https://unsplash.com/@kellysikkema?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/black-pencil-on-white-surface-g59r724bayQ?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "korean-double-consonants": {
     "query": "street food stall night",
     "id": "QAkqxrH6mvc",
