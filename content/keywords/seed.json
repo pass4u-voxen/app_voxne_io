@@ -733,6 +733,116 @@
           ]
         }
       ]
+    },
+    {
+      "app": "knightfall",
+      "appName": "Knightfall",
+      "package": "io.voxen.knightfall",
+      "stores": [
+        "google",
+        "ios"
+      ],
+      "audience": "en",
+      "oneLiner": "A story-driven turn-based tactics RPG (SRPG) in 16-bit pixel art: a princess training as a knight, 6 classes, 1,000+ rune/charm weapons, offline, no ads, Season 1 free then one-time purchase.",
+      "funnelHook": "Catch players looking for a tactics RPG / offline / no-ads mobile game or missing classic 90s SRPGs; give a genuinely useful guide to the genre, so the banner for a pixel tactics RPG fits naturally.",
+      "cautions": "Other games may be named only as genre references, never disparaged, never implying affiliation. No made-up rankings, sales or review numbers. Don't call any list 'the best' without explaining criteria.",
+      "clusters": [
+        {
+          "name": "Finding a tactics RPG",
+          "intent": "wants a turn-based tactics game to play on a phone",
+          "keywords": [
+            {
+              "kw": "turn based tactics rpg mobile",
+              "type": "commercial",
+              "priority": 1,
+              "status": "queued",
+              "angle": "what makes a good mobile tactics RPG: grid, positioning, class depth, story; how to judge one"
+            },
+            {
+              "kw": "offline rpg games for android",
+              "type": "commercial",
+              "priority": 1,
+              "status": "queued",
+              "angle": "what 'offline' really means in mobile RPGs (no always-online, no energy timers) and how to check before installing"
+            },
+            {
+              "kw": "rpg games without ads",
+              "type": "commercial",
+              "priority": 1,
+              "status": "queued",
+              "angle": "premium vs free-to-play models, one-time purchase, how to tell from the store page"
+            },
+            {
+              "kw": "games like fire emblem",
+              "type": "commercial",
+              "priority": 2,
+              "status": "queued",
+              "angle": "what players love in that series (positioning, character bonds, permadeath choice) and which genre traits to look for"
+            },
+            {
+              "kw": "pixel art rpg games",
+              "type": "commercial",
+              "priority": 2,
+              "status": "queued",
+              "angle": "why 16-bit pixel art still works; what to look for in a modern pixel RPG"
+            }
+          ]
+        },
+        {
+          "name": "Understanding the genre",
+          "intent": "new to tactics RPGs, wants to learn how they work",
+          "keywords": [
+            {
+              "kw": "what is a tactics rpg",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "SRPG/TRPG definition, grid & turns, how it differs from JRPG and strategy games"
+            },
+            {
+              "kw": "tactics rpg tips for beginners",
+              "type": "info",
+              "priority": 1,
+              "status": "queued",
+              "angle": "positioning, front/back line, terrain and range, focus fire, protect healers"
+            },
+            {
+              "kw": "how to build a balanced rpg party",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "tank / healer / damage / support roles and why each matters"
+            },
+            {
+              "kw": "knight vs paladin class",
+              "type": "info",
+              "priority": 3,
+              "status": "queued",
+              "angle": "classic RPG class archetypes explained: knight, paladin, white/black mage, archer, rogue"
+            }
+          ]
+        },
+        {
+          "name": "Classic SRPG nostalgia",
+          "intent": "misses 90s console tactics/JRPGs",
+          "keywords": [
+            {
+              "kw": "classic tactics rpg games",
+              "type": "info",
+              "priority": 2,
+              "status": "queued",
+              "angle": "history of the genre from the 16-bit era and what defined it"
+            },
+            {
+              "kw": "why are retro rpgs so good",
+              "type": "info",
+              "priority": 3,
+              "status": "queued",
+              "angle": "what older RPGs did well (pacing, music, story) and why players return to them"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

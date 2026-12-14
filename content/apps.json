@@ -91,6 +91,30 @@
         "/assets/screens/daily_hangul/2.jpg",
         "/assets/screens/daily_hangul/3.jpg"
       ]
+    },
+    {
+      "slug": "knightfall",
+      "name": "Knightfall",
+      "type": "Tactics RPG",
+      "audience": "en",
+      "tagline": "A princess who would be a knight — pixel tactics RPG",
+      "status": "Live",
+      "accent": "#d4a24c",
+      "summary": "A story-driven turn-based tactics RPG in 16-bit pixel art. Princess Monami trains as a knight to prove she is the rightful heir, across a 9-season story with 6 class skill trees, 1,000+ weapons built from runes and charms, and an endless dungeon after the ending. Single-player, playable offline, no ads.",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=io.voxen.knightfall",
+        "ios": "https://apps.apple.com/us/app/knightfall-pixel-tactics-rpg/id6828883909"
+      },
+      "icon": "/assets/icons/knightfall.png",
+      "screens": [
+        "/assets/screens/knightfall/1.jpg",
+        "/assets/screens/knightfall/2.jpg",
+        "/assets/screens/knightfall/3.jpg"
+      ]
     }
   ]
 }

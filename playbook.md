@@ -35,7 +35,7 @@ Everything you need is in this repo: pick a keyword from `content/keywords/seed.
 ```yaml
 ---
 title: "<compelling title that contains the target keyword naturally>"
-app: <paintrip | everyday_japanese | daily_hangul>
+app: <paintrip | everyday_japanese | daily_hangul | knightfall>
 targetKeyword: <the exact keyword you targeted>
 date: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -95,6 +95,10 @@ The `app` field only decides which banner shows. Choose it by topic fit.
 **daily_hangul** — Daily Writing Hangul; **learn Korean by writing by hand**. Audience: foreign beginners learning Korean.
 → Topics: how to write Hangul, the Korean alphabet, learning Korean by writing.
 → Accurate stroke order/romanization required.
+
+**knightfall** — Knightfall, a story-driven turn-based tactics RPG (SRPG) in 16-bit pixel art: a princess trains as a knight, 6 class skill trees, 1,000+ weapons from runes × charms, an endless dungeon after the ending. Single-player, offline, no ads; Season 1 free, full story by one-time purchase. Audience: players who like tactics/strategy RPGs, classic 90s SRPGs/JRPGs, or want a premium offline game without ads.
+→ Topics: tactics RPG guides and beginner tips, RPG classes and party building, offline / no-ads mobile games, pixel-art and retro RPGs, the history of the genre.
+→ ⚠️ Other games may appear only as genre references — never disparage them, never imply affiliation. No made-up rankings, sales or review numbers. A "best X" article must state its criteria.
 
 The two "writing" apps share a theme the articles can lean on: *you don't really retain a script until you write it by hand.* Say that about handwriting in general — not about our apps.
 
