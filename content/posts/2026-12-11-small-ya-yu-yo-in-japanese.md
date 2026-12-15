@@ -66,7 +66,7 @@ Three rows behave differently in the common **Hepburn** system, because し, ち
 2. **ち row:** ちゃ *cha*, ちゅ *chu*, ちょ *cho*
 3. **じ row:** じゃ *ja*, じゅ *ju*, じょ *jo*
 
-You may also see **Kunrei** romanization, used in some Japanese textbooks, which writes these as *sya*, *tya* and *zya*. Both refer to the same sounds. Kunrei spellings come from Japan's 1954 Cabinet notice on romanization, which a [new Cabinet notice in December 2025](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf) replaced; its main table now writes シャ and チャ as *sha* and *cha*. Most dictionaries, signs and learning materials aimed at English speakers use Hepburn.
+You may still see **Kunrei** romanization in older Japanese textbooks and signs, which writes these as *sya*, *tya* and *zya*. Both refer to the same sounds. Kunrei spellings come from Japan's 1954 Cabinet notice on romanization, which was abolished by a [new Cabinet notice on 22 December 2025](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html); the [new table](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf) writes シャ and チャ as *sha* and *cha*. Most dictionaries, signs and learning materials aimed at English speakers use Hepburn.
 
 Combinations often pair with long vowels and small tsu, so it helps to see them together:
 

@@ -9,7 +9,7 @@ description: "Want a Brawl Stars coloring book? What to check before buying one,
 cover:
 coverQuery: crayons stapled booklet table
 lang: en
-draft: true
+draft: false
 ---
 
 Your child has colored a few loose Brawl Stars pages, and now they want a whole book of their favorite Brawlers to work through from the first page to the last.
@@ -31,7 +31,7 @@ That's also why a giant book can backfire. Two hundred pages is not a goal a sev
 
 ## If you're buying one: what to check
 
-If you'd rather buy a printed book, a few minutes of checking saves disappointment. Listings vary widely in quality and page count, and it's worth knowing what you're paying for: Brawl Stars is a game made by Supercell, and most Brawl Stars coloring material you'll find, printed or online, is **fan-made**, not official. That's fine for coloring at home. Supercell's [Fan Content Policy](https://supercell.com/en/fan-content-policy/) asks fan creators to include the notice "This material is unofficial and is not endorsed by Supercell" and does not permit manufacturing or distributing physical items bearing Supercell assets without a separate written agreement.
+If you'd rather buy a printed book, a few minutes of checking saves disappointment. Listings vary widely in quality and page count, and it's worth knowing what you're paying for: Brawl Stars is a game made by Supercell, and most Brawl Stars coloring material you'll find, printed or online, is **fan-made**, not official. That's fine for coloring at home. Supercell's [Fan Content Policy](https://supercell.com/en/fan-content-policy/) asks fan creators to include the notice "This material is unofficial and is not endorsed by Supercell" and does not permit manufacturing or distributing physical items bearing Supercell assets without a separate written agreement. In practice, that means a printed Brawl Stars coloring book from a third-party seller is not covered by the Fan Content Policy unless the seller has an agreement with Supercell, so check who published it before you buy. If you can't tell, the homemade route below is the simpler choice.
 
 - **Look at sample pages.** Good listings show interior pages. If they only show the cover, be cautious.
 - **Check the line art.** Clean, closed outlines with large areas suit younger kids. Thin, sketchy lines and tiny details frustrate them.
