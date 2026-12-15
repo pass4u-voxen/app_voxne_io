@@ -3,7 +3,7 @@ title: "Long Vowels in Japanese: How to Read and Write おう, えい and ー"
 app: everyday_japanese
 targetKeyword: long vowels in Japanese
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [Hiragana, Katakana, Beginner Japanese]
 description: "Long vowels in Japanese explained: why おう and えい stretch the sound, when katakana uses ー, how to romanize them, and how to write them by hand."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can read every character in **おとうさん**, so you say *o-to-u-san*. A Japanese speaker hears something slightly off. The word is *otōsan*, "father," and that う isn't really a *u* at all. It's telling you to hold the *o* a little longer.
+You can read every character in **おとうさん**, yet the word is *otōsan*, "father," not *o-to-u-san*: that う just holds the *o* longer.
 
-**Long vowels in Japanese** cause more misreadings and misspellings than almost anything else at the beginner stage, and not because they're hard. It's because the spelling rules look inconsistent until you see the one idea underneath them.
+**Long vowels in Japanese** are vowels held for two beats instead of one, and the extra beat changes meaning: **おばさん** (aunt) vs **おばあさん** (grandmother). In hiragana you add a vowel kana (あ, い, う; usually い after an *e* and う after an *o*). In katakana you add the line **ー**, as in **コーヒー**.
 
 ## The key idea: a long vowel is an extra beat
 
@@ -34,15 +34,15 @@ The reframe is this: when you see a vowel kana that seems to repeat or tag along
 
 ## The hiragana spelling rules, vowel by vowel
 
-In hiragana, a long vowel is written by adding a vowel kana after the syllable. Which kana you add depends on the vowel.
+In hiragana, a long vowel is written by adding a vowel kana after the syllable. Which kana you add depends on the vowel. The rules below follow [Modern Kana Usage](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai1.html) (現代仮名遣い), the Japanese Cabinet notice that standard spelling is based on.
 
 1. **Long a: add あ.** おかあさん (*okāsan*, mother), おばあさん.
 2. **Long i: add い.** おにいさん (*onīsan*, older brother), いいえ (*iie*, no), ちいさい (*chiisai*, small).
 3. **Long u: add う.** くうき (*kūki*, air), すうがく (*sūgaku*, math), ゆうびん (*yūbin*, mail).
-4. **Long e: usually add い, sometimes え.** せんせい (*sensei*, teacher), えいが (*eiga*, movie), とけい (*tokei*, clock). In everyday speech, えい usually sounds like a long *ē*. A small group of words uses ええ instead, most commonly おねえさん (*onēsan*, older sister) and ええ (*ē*, yeah).
+4. **Long e: usually add い, sometimes え.** せんせい (*sensei*, teacher), えいが (*eiga*, movie), とけい (*tokei*, clock). In everyday speech, えい usually sounds like a long *ē*. A small group of words uses ええ instead, most commonly おねえさん (*onēsan*, older sister) and ええ (*ē*, yeah). [Modern Kana Usage](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html) writes words like えいが and とけい with い whether they're pronounced as a long *ē* or as *e-i*.
 5. **Long o: usually add う, sometimes お.** おとうさん, がっこう (*gakkō*, school), ありがとう (*arigatō*, thank you). A small, fixed set of words uses おお instead: おおきい (*ōkii*, big), とおい (*tōi*, far), こおり (*kōri*, ice), おおい (*ōi*, many), とお (*tō*, ten), とおる (*tōru*, to pass through).
 
-Rules 4 and 5 are where learners get tripped up. The good news is that the exceptions are a short list. If you're unsure, **えい** and **おう** are the safe defaults; learn the ええ and おお words as individual vocabulary. (The おお spelling mostly survives in words that used to be written with ほ or を in older Japanese, which is why there's no sound-based way to predict them.)
+Rules 4 and 5 are where learners get tripped up. The good news is that the exceptions are a short list. If you're unsure, **えい** and **おう** are the safe defaults; learn the ええ and おお words as individual vocabulary. (According to [Modern Kana Usage](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html), the おお words are ones that were written with ほ or を after an *o*-row kana in historical kana spelling, which is why there's no sound-based way to predict them.)
 
 One caution: an う after an お-sound isn't *always* a long vowel. In verbs like **おもう** (*omou*, to think), the う is the verb ending, and careful speakers pronounce it as a separate beat. When the う is part of the grammar rather than the stretch, it keeps its own sound.
 
