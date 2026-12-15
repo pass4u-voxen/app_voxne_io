@@ -26,7 +26,18 @@ Everything you need is in this repo: pick a keyword from `content/keywords/seed.
 5. **Add 1–2 internal links** to related existing posts for the same app, in‑context (`[anchor text](/other-slug/)`). This matters for SEO. Skip if there are none for that app yet.
 6. **Set `coverQuery`** in the frontmatter (see Frontmatter notes). You don't fetch the image yourself — the build does.
 7. **Mark the keyword `"status": "used"`** in `content/keywords/seed.json` (same commit).
-8. **Commit & push** to `main`. Commit message: `post: <title>`.
+8. **Run the AEO/GEO pre-publish check below. Do not commit until every item passes.**
+9. **Commit & push** to `main`. Commit message: `post: <title>`.
+
+### AEO/GEO pre-publish check (mandatory, every post — full guideline in `aeo-geo.md`)
+- [ ] **Answer first:** the text before the first `##` is at most one situation sentence plus a self‑contained **40–60 word direct answer** that contains the exact `targetKeyword`.
+- [ ] **Sources:** 1–3 inline links to primary/authoritative sources, each one opened and confirmed to support its sentence. If the sandbox can't reach a site, reuse a source already cited (and verified) in another post in `content/posts/`, or leave the claim unsourced. Never an unverified URL, never an invented number.
+- [ ] **Self‑contained sections:** no paragraph under a `##` starts with This/That/These/It/They/Here/Above; question‑style H2s where natural.
+- [ ] **Concrete facts over adjectives;** comparisons as a Markdown table, steps as numbered lists.
+- [ ] **No keyword stuffing** (the keyword appears naturally; density well under 2%).
+- [ ] **No cannibalization:** no existing post has the same or near‑duplicate `targetKeyword`.
+- [ ] **Banned topics:** nothing about Brawl Stars, Brawlers or Supercell.
+- [ ] `date` and `updated` = today (KST).
 
 ---
 
