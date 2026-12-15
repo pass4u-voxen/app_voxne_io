@@ -3,7 +3,7 @@ title: "How to Learn Japanese by Writing: A Practical Beginner's Routine"
 app: everyday_japanese
 targetKeyword: how to learn Japanese by writing
 date: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-16
 tags: [Learn Japanese, Japanese Handwriting, Study Routine]
 description: "Learn how to learn Japanese by writing with a practical routine for kana, vocabulary, recall, and short sentences—without endless copying."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can recognize a Japanese word when you see it, but when you try to write it, your mind goes blank. Maybe you've copied a hiragana chart several times and still hesitate over simple words. If you're wondering **how to learn Japanese by writing**, the answer isn't to fill more pages. It's to change *what you do between writing attempts*.
+You've copied a hiragana chart several times, yet your mind goes blank when you try to write a simple word.
 
-Writing works best as a cycle: **look, write, hide, recall, and check**. Start with a few characters, then use them in words and short sentences.
+**How to learn Japanese by writing** comes down to a cycle: **look, write, hide, recall, and check**. Start with five hiragana in correct stroke order, cover the model and write each from memory, then move to words like ねこ and short sentences like これはねこです. What you do *between* writing attempts matters more than how many pages you fill.
 
 ## What writing practice can—and cannot—do
 
@@ -25,7 +25,7 @@ There are two different skills:
 - **Recognition:** seeing ね and knowing it is *ne*.
 - **Recall:** hearing *ne* or thinking of the sound and producing ね without looking.
 
-Both matter. If you only trace or copy, you spend most of your time practicing with the answer visible. **Covering the example before writing** gives you a better test of what you remember.
+Both matter. If you only trace or copy, you spend most of your time practicing with the answer visible. **Covering the example before writing** gives you a better test of what you remember. Retrieval also builds memory: in a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who practiced recalling prose passages retained substantially more on delayed tests than students who restudied them.
 
 Writing isn't a complete Japanese course, either. You still need listening, pronunciation, vocabulary, grammar, and reading. Think of handwriting as one part of a balanced routine.
 
@@ -82,7 +82,7 @@ Once a few words feel familiar, give them context:
 *Kore wa neko desu.*  
 "This is a cat."
 
-The particle **は** is written *ha* but pronounced *wa* in this grammatical role. The final **。** is Japanese sentence punctuation.
+The particle **は** is written *ha* but pronounced *wa* in this grammatical role. Japan's Agency for Cultural Affairs [modern kana usage rules](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html) specify that the particle は is written with は, as in 今日は日曜です (*kyō wa nichiyō desu*, "today is Sunday"). The final **。** is Japanese sentence punctuation.
 
 Write the sentence while looking, then hide it and reconstruct it in smaller pieces: これ / は / ねこ / です / 。. Japanese normally doesn't use spaces between these parts; the slashes are just a study aid.
 

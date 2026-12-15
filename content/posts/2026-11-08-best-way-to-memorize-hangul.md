@@ -3,7 +3,7 @@ title: "The Best Way to Memorize Hangul: Recall, Not Rereading"
 app: daily_hangul
 targetKeyword: best way to memorize Hangul
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-16
 tags: [Hangul, Learn Korean, Memory]
 description: "The best way to memorize Hangul is to recall it, not reread it: a week-long plan using writing from memory, confusable pairs and real words to decode."
 cover:
@@ -12,15 +12,15 @@ lang: en
 draft: false
 ---
 
-You've looked at the Hangul chart a dozen times. Each time it makes sense, and each time, a day later, you're squinting at **ㅓ** and **ㅗ** trying to remember which is which. Looking at the chart feels like studying, so why doesn't it stick?
+You've looked at the Hangul chart a dozen times, yet a day later you're still squinting at **ㅓ** and **ㅗ** trying to remember which is which.
 
-Because recognizing a letter while the answer sits next to it is a different skill from **producing it from memory**. The **best way to memorize Hangul** is to stop rereading and start retrieving: write letters with the chart hidden, read real words with no romanization, and spend extra time on the handful of letters you confuse. The alphabet is small enough that this works quickly, but the method matters more than the hours.
+The **best way to memorize Hangul** is to retrieve the letters instead of rereading the chart: write each letter with the chart hidden, read real words without romanization, drill the few pairs you confuse, and repeat for ten to fifteen minutes a day over a week. Producing a letter from memory builds the recall that recognition alone never does.
 
 ## Why rereading the chart doesn't work
 
-A chart gives you the answer before you've had to look for it. Your brain registers "yes, I know that one," and the feeling of familiarity is easy to mistake for knowing.
+Recognizing a letter while the answer sits next to it is a different skill from **producing it from memory**. A chart gives you the answer before you've had to look for it. Your brain registers "yes, I know that one," and the feeling of familiarity is easy to mistake for knowing.
 
-Memory gets stronger when you **pull information out**, not when you put it in again. Every time you try to recall what **ㅂ** sounds like, struggle a little, and then check, you strengthen the path you'll need when you see ㅂ in a real word. Getting it wrong and correcting it is part of the process, not a sign it isn't working.
+Memory gets stronger when you **pull information out**, not when you put it in again. Every time you try to recall what **ㅂ** sounds like, struggle a little, and then check, you strengthen the path you'll need when you see ㅂ in a real word. Getting it wrong and correcting it is part of the process, not a sign it isn't working. In a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who were tested on a passage retained substantially more two days or a week later than students who restudied it, even though restudying made them more confident.
 
 Three habits follow from that:
 
@@ -30,7 +30,7 @@ Three habits follow from that:
 
 ## Use the system, then test yourself on it
 
-Hangul was designed to be learnable, and you should let its logic do some of the memorizing for you. Consonants come in **families** built from a few basic shapes (ㄱ → ㅋ, ㄴ → ㄷ → ㅌ, ㅁ → ㅂ → ㅍ, ㅅ → ㅈ → ㅊ, ㅇ → ㅎ), and an extra stroke usually means a stronger or breathier sound. Vowels are a long line plus short marks, and a **doubled mark adds a *y* sound**: ㅏ (a) becomes ㅑ (ya). If you haven't seen this layout yet, the [guide to the Korean alphabet for beginners](/korean-alphabet-for-beginners/) walks through every family.
+Hangul was designed to be learnable, and you should let its logic do some of the memorizing for you. According to the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/001.html), the alphabet has just 24 basic consonants and vowels, so it is small enough to learn quickly; the method matters more than the hours. Consonants come in **families** built from a few basic shapes (ㄱ → ㅋ, ㄴ → ㄷ → ㅌ, ㅁ → ㅂ → ㅍ, ㅅ → ㅈ → ㅊ, ㅇ → ㅎ), and an extra stroke usually means a stronger or breathier sound. Vowels are a long line plus short marks, and a **doubled mark adds a *y* sound**: ㅏ (a) becomes ㅑ (ya). If you haven't seen this layout yet, the [guide to the Korean alphabet for beginners](/korean-alphabet-for-beginners/) walks through every family.
 
 But understanding the system is still input. Turn it into recall questions:
 

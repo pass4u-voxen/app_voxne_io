@@ -3,7 +3,7 @@ title: "Learn Hangul by Writing: A 15-Minute Practice Routine That Builds Recall
 app: daily_hangul
 targetKeyword: learn Hangul by writing
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-16
 tags: [Hangul, Korean Learning, Handwriting]
 description: "Learn Hangul by writing with a practical 15-minute routine: build syllables, recall letters without looking, and check your Korean handwriting."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-You recognize ㄱ and ㅏ when you see them, but when you sit down with a blank page, you hesitate. That's the gap between **recognizing Hangul** and being able to produce it. If you want to **learn Hangul by writing**, the goal is not to fill pages with copied characters. It's to look, write, hide the example, and retrieve the shape from memory.
+You recognize ㄱ and ㅏ on sight, but in front of a blank page you hesitate: that's the gap between **recognizing Hangul** and producing it.
 
-This guide assumes you're new to the Korean alphabet. It gives you a short routine you can repeat, plus a way to tell whether your writing is actually becoming more independent.
+To **learn Hangul by writing**, practice recall, not copying. Pick five letters, write each a few times with a model visible, then hide the model, write them from memory, check, and correct. Next, combine the letters into syllable blocks like 나 and 모, then short words. Fifteen minutes a day of this write–hide–recall cycle builds real recall.
 
 ## First, understand what you're writing
 
-Hangul letters are arranged into **syllable blocks**, not written in a continuous horizontal string like English letters. Each block has an initial consonant position and a vowel, and some blocks have a final consonant called **받침** (*batchim*).
+Hangul letters are arranged into **syllable blocks**, not written in a continuous horizontal string like English letters; the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/001.html) gives 꿀벌 (bee) as an example, written as two blocks rather than as a row of separate letters. Each block has an initial consonant position and a vowel, and some blocks have a final consonant called **받침** (*batchim*).
 
 Start with these combinations:
 
@@ -48,9 +48,9 @@ Write each symbol two more times while the reference is visible. Don't move on s
 
 Cover the examples. Say or think of a symbol, then write it without peeking. Reveal the reference and compare immediately.
 
-Ask three questions: Is the shape correct? Is it facing the right direction? Could I distinguish it from another letter at a glance?
+Ask three questions: Is the shape correct? Is it facing the right direction? Could I distinguish it from another letter at a glance? Direction is where handwriting helps most: in a [2008 study by Longcamp and colleagues](https://pubmed.ncbi.nlm.nih.gov/18201124/), adults taught new characters by pen-and-paper writing were better at telling them from their mirror images, for several weeks, than adults taught by typing.
 
-If you mix up **ㅏ** and **ㅓ**, draw them side by side and pay attention to which side the short stroke points toward. If you confuse **ㅗ** and **ㅜ**, compare the short stroke above or below the horizontal line. Make the comparison specific; writing the same wrong form ten times will not fix it.
+If you mix up **ㅏ** and **ㅓ**, draw them side by side and pay attention to which side the short stroke points toward. If you confuse **ㅗ** and **ㅜ**, compare the short stroke above or below the horizontal line. According to the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/003.html), these vowels were originally built from a dot placed on one side of a line: right of ㅣ for ㅏ, left for ㅓ, above ㅡ for ㅗ, below for ㅜ. Make the comparison specific; writing the same wrong form ten times will not fix it.
 
 ### Minutes 6–10: assemble syllables
 

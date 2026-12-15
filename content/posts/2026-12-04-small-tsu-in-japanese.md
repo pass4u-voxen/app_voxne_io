@@ -3,7 +3,7 @@ title: "Small Tsu in Japanese: What っ Does and How to Read, Write and Romanize
 app: everyday_japanese
 targetKeyword: small tsu in Japanese
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-16
 tags: [Hiragana, Katakana, Beginner Japanese]
 description: "Small tsu in Japanese explained: what っ does to a word, how to pronounce the pause, how to romanize it, and how to write it so it never looks like つ."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can read every hiragana on the chart, and then a word like **きって** stops you. There's a つ in it, but smaller, and if you read it as *ki-tsu-te* you get the word wrong. Japanese uses that little character constantly, so it's worth getting it right early.
+If you can read every hiragana but a word like **きって** stops you, the little つ that Japanese uses constantly is the reason.
 
-The small つ is called **sokuon** (促音), and most learners know it simply as **small tsu** or *chiisai tsu*. It looks like a letter, but it doesn't make the *tsu* sound at all.
+The **small tsu in Japanese** (っ in hiragana, ッ in katakana), called **sokuon** (促音) or *chiisai tsu*, does not make a *tsu* sound. It marks a one-beat pause that doubles the next consonant: きって is *kitte* (postage stamp), not *ki-tsu-te*. In romaji, it is written by doubling the following consonant.
 
 ## The key idea: っ is a beat of silence
 
@@ -54,14 +54,14 @@ When you practice, clap or tap the beats. *O-to* is two taps; *o-t-to* is three,
 
 ## How to romanize it
 
-In the Hepburn romanization most textbooks use, small tsu is written by **doubling the next consonant**:
+In the Hepburn romanization most textbooks use, small tsu is written by **doubling the next consonant**, with one exception: [Hepburn writes a doubled *ch* as *tch*](https://en.wikipedia.org/wiki/Sokuon).
 
 - きって → *kitte*
 - がっこう → *gakkō*
 - ざっし → *zasshi* (the whole *sh* isn't doubled, only the *s*)
 - まっちゃ → *matcha* (before *ch*, Hepburn uses *t*, not *c*)
 
-So whenever you see a doubled consonant in romaji, like the *pp* in *Nippon* or the *kk* in *Hokkaidō*, there's a small tsu in the original. The exception is *nn*, which as covered above comes from ん.
+So whenever you see a doubled consonant in romaji, like the *pp* in *Nippon* or the *kk* in *Hokkaidō*, there's a small tsu in the original. The exception is *nn*, which comes from ん followed by an N-row character.
 
 On a keyboard, the same logic applies: type the consonant twice. Typing *kitte* gives きって. If you ever need a small っ on its own, most input methods produce it with *ltu* or *xtu*.
 

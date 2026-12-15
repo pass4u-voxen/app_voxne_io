@@ -3,7 +3,7 @@ title: "How to Learn Korean for Beginners: A Roadmap for Your First Three Months
 app: daily_hangul
 targetKeyword: how to learn Korean for beginners
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-16
 tags: [Learn Korean, Korean for Beginners, Study Plan]
 description: "How to learn Korean for beginners: what to learn first, in what order, and how to practice Hangul, sounds, sentence structure and polite speech."
 cover:
@@ -12,15 +12,15 @@ lang: en
 draft: false
 ---
 
-You've decided to learn Korean, maybe because of a show, a trip, a friend, or music you can't stop playing. Then you open a search page and get a hundred apps, textbooks and "learn Korean fast" videos, all starting in different places.
+You've decided to learn Korean, maybe because of a show, a trip, a friend or music, and every app, textbook and "learn Korean fast" video starts in a different place.
 
-If you're wondering **how to learn Korean for beginners**, the useful answer isn't a magic resource. It's an **order**. Korean has a few foundations that make everything after them easier, and a few traps that waste beginners' first months. Get the order right and any decent textbook, app or class becomes far more effective.
+**How to learn Korean for beginners** comes down to order: first master Hangul by writing it from memory and learn the main sound-change rules, then subject–object–verb sentence order, the core particles and the polite -요 speech level, and only then build vocabulary, numbers and daily listening. A realistic routine takes 15–25 minutes a day.
 
 ## The insight: Korean is hard in a different place than you expect
 
-Most people assume the alphabet will be the hard part. It's the opposite. **Hangul** is one of the most learnable writing systems in the world: 24 basic letters, built on a visible logic. Many learners can read it slowly within a week or two of steady practice.
+Most people assume the alphabet will be the hard part. It's the opposite. **Hangul** is one of the most learnable writing systems in the world: according to the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/001.html), it has 24 basic consonants and vowels, built on a visible logic. Many learners can read it slowly within a week or two of steady practice.
 
-What takes real time is everything after the alphabet: **sounds that change** when letters meet, a **sentence order** that puts the verb last, small **particles** that mark each word's role, and **speech levels** that change verb endings depending on who you're talking to. A good beginner plan gets the alphabet done quickly and properly, then spends its energy on those four things.
+What takes real time is everything after the alphabet: **sounds that change** when letters meet, a **sentence order** that puts the verb last, small **particles** that mark each word's role, and **speech levels** that change verb endings depending on who you're talking to. A good beginner plan gets the alphabet done quickly and properly, then spends its energy on those four things. Korean has a few foundations that make everything after them easier, and a few traps that waste beginners' first months. Get the order right and any decent textbook, app or class becomes far more effective.
 
 ## Month 1: Hangul and the sound system
 
@@ -30,7 +30,7 @@ Start with the 14 basic consonants and 10 basic vowels, grouped by shape rather 
 
 ### 2. Drop romanization as early as you can
 
-Romanization (writing Korean in Latin letters, like *annyeonghaseyo*) is a crutch that turns into a trap. It can't represent sounds like **ㅓ** (*eo*) or **ㅡ** (*eu*) accurately, and it makes you read Korean through English habits. Use it for the first few days, then switch to Hangul plus audio.
+Romanization (writing Korean in Latin letters, like *annyeonghaseyo*) is a crutch that turns into a trap. It can't represent sounds like **ㅓ** (*eo*) or **ㅡ** (*eu*) accurately, and it makes you read Korean through English habits. Even the official [Romanization of Korean](https://www.korean.go.kr/front_eng/roman/roman_01.do) from the National Institute of Korean Language needs two-letter spellings for these vowels, writing ㅓ as *eo* and ㅡ as *eu*. Use it for the first few days, then switch to Hangul plus audio.
 
 ### 3. Learn the two sound rules that matter most
 

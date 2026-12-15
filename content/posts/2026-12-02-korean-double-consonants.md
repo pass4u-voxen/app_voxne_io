@@ -3,7 +3,7 @@ title: "Korean Double Consonants: How to Write ㄲ ㄸ ㅃ ㅆ ㅉ and Hear the 
 app: daily_hangul
 targetKeyword: Korean double consonants
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-16
 tags: [Hangul, Korean Pronunciation, Korean Writing]
 description: "Korean double consonants explained: how to write ㄲ ㄸ ㅃ ㅆ ㅉ, how tense sounds differ from plain and aspirated ones, and drills that make them stick."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can read 오빠, 떡볶이 and 아저씨, and you know the doubled letters are "stronger" somehow. But when you say 빵 (bread), it comes out like 방 (room), and listening to a native speaker doesn't help, because to your ear 달, 탈 and 딸 sound like the same word said three ways.
+If your 빵 (bread) comes out like 방 (room), and 달, 탈 and 딸 sound like one word said three ways, that's normal: English doesn't use this difference to tell words apart, so your ear has never had a reason to notice it.
 
-That's normal. English doesn't use the difference between these sounds to tell words apart, so your ear has never had a reason to notice it. The **Korean double consonants**, ㄲ ㄸ ㅃ ㅆ ㅉ, are easy to write and take real practice to hear. This guide covers both.
+**Korean double consonants** are the five tense consonants ㄲ, ㄸ, ㅃ, ㅆ and ㅉ, each written as a plain letter doubled. They are pronounced with almost no puff of air and a tightened throat, which separates them from plain consonants (ㄱ ㄷ ㅂ ㅅ ㅈ) and aspirated ones (ㅋ ㅌ ㅍ ㅊ).
 
 ## The insight: it's a set of three, not a pair
 
@@ -64,7 +64,7 @@ The last pair is the one you'll meet first in real life. In a shop, 싸요 means
 
 ### Listen to the vowel, too
 
-The consonant isn't the only clue. In standard Seoul speech, a syllable that starts with a tense or aspirated consonant usually begins at a **slightly higher pitch** than one starting with a plain consonant. Many learners find 딸 and 달 easier to tell apart once they listen to the vowel after the consonant, not just the consonant itself. Notice it, but don't exaggerate it in your own speech.
+The consonant isn't the only clue. In standard Seoul speech, a syllable that starts with a tense or aspirated consonant usually begins at a **slightly higher pitch** than one starting with a plain consonant. An [acoustic study of 36 Seoul Korean speakers](https://doi.org/10.1017/S0952675706000911) (Silva, *Phonology*, 2006) found that words beginning with plain stops have a significantly lower average pitch than comparable words beginning with tense or aspirated stops. Many learners find 딸 and 달 easier to tell apart once they listen to the vowel after the consonant, not just the consonant itself. Notice it, but don't exaggerate it in your own speech.
 
 ## How to write ㄲ ㄸ ㅃ ㅆ ㅉ
 
@@ -88,7 +88,7 @@ On a standard Korean keyboard, you type them with **Shift**: Shift + ㄱ gives �
 
 ## Tense sounds that aren't spelled double
 
-Once your ear starts catching tense sounds, you'll hear them where the spelling shows a plain letter. 학교 (school) is written with ㄱ but pronounced *hak-kkyo*. 식당 (restaurant) sounds like *sik-ttang*. This happens regularly when a plain consonant follows a final ㄱ, ㄷ or ㅂ sound.
+Once your ear starts catching tense sounds, you'll hear them where the spelling shows a plain letter. 학교 (school) is written with ㄱ but pronounced *hak-kkyo*. 식당 (restaurant) sounds like *sik-ttang*. This happens regularly when a plain consonant follows a final ㄱ, ㄷ or ㅂ sound: Article 23 of Korea's [Standard Pronunciation rules](https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002), published by the National Institute of Korean Language, states that ㄱ, ㄷ, ㅂ, ㅅ and ㅈ after those finals are pronounced tense.
 
 The official romanization ignores this (*hakgyo*, *sikdang*), so don't let it confuse you. Spelling shows the word, and pronunciation follows the sound rules. That's one more reason to learn words by **writing them while saying them aloud**: your hand learns the spelling while your mouth learns the sound.
 

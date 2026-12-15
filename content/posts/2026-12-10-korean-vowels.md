@@ -3,7 +3,7 @@ title: "Korean Vowels: How to Read and Write the 10 Basic Vowels"
 app: daily_hangul
 targetKeyword: Korean vowels
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 tags: [Korean Vowels, Hangul, Korean Handwriting]
 description: "Korean vowels made simple: the three strokes behind all 10 basic vowels, the correct stroke order for each, and where they sit in a syllable block."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You've learned that **ㅏ** is "a," but then **ㅓ**, **ㅗ** and **ㅜ** show up and they all look like the same line with a tick stuck on a different side. If the **Korean vowels** feel like a set of near-identical symbols, you're seeing something real: they *are* built from the same parts. That's the good news.
+If **ㅏ**, **ㅓ**, **ㅗ** and **ㅜ** look like the same line with a tick stuck on a different side, you're seeing something real, and it's good news: you can learn a small system instead of ten shapes.
 
-Once you see how the vowels were designed, you stop memorizing ten shapes and start reading a small system. This guide covers that system, how to write each vowel stroke by stroke, and where vowels go inside a syllable.
+**Korean vowels** are built from three strokes: a short stroke (originally a dot for heaven), a horizontal line (earth) and a vertical line (a person). Each of the 10 basic vowels, ㅏ ㅑ ㅓ ㅕ ㅗ ㅛ ㅜ ㅠ ㅡ ㅣ, is a long line with zero, one or two short strokes, and the short stroke's direction tells them apart.
 
 ## Three building blocks behind every vowel
 
@@ -23,6 +23,8 @@ When King Sejong's scholars designed Hangul in the 15th century, they built the 
 - **a dot (·)** for heaven, which in modern writing became a short stroke,
 - **a horizontal line (ㅡ)** for the flat earth,
 - **a vertical line (ㅣ)** for a person standing upright.
+
+The [National Hangeul Museum](https://www.hangeul.go.kr/lang/en/html/education/Hangeul.do) puts it simply: "The three basic vowels reflect the idea of sky, earth and human."
 
 Every basic vowel is one of the long lines, with zero, one or two short strokes attached. That gives you three rules instead of ten memorized shapes:
 
@@ -34,7 +36,7 @@ The short stroke's direction is the main thing to watch. On a vertical line it p
 
 ## The 10 basic Korean vowels at a glance
 
-Here they are in standard dictionary order, with Revised Romanization and a rough sound guide. The English comparisons are only approximate, so check each one against native audio.
+The table lists the 10 basic Korean vowels in standard dictionary order, with [Revised Romanization](https://www.korean.go.kr/front_eng/roman/roman_01.do) (the official system of the National Institute of Korean Language) and a rough sound guide. The English comparisons are only approximate, so check each one against native audio.
 
 | Vowel | Romanization | Rough sound | Shape |
 | --- | --- | --- | --- |

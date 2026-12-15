@@ -3,7 +3,7 @@ title: "Why Can't I Remember Japanese? Five Kinds of Forgetting and How to Fix E
 app: everyday_japanese
 targetKeyword: why can't I remember Japanese
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-16
 tags: [Japanese Learning, Memory, Study Methods]
 description: "Why can't I remember Japanese? Find out which of five common kinds of forgetting is happening to you and the specific fix for each one."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You studied last week. You were sure you knew those words. Today you open your notes and half of them look like strangers, and the kana you "finished" a month ago now takes a second too long to read. If you're asking **why can't I remember Japanese**, you're far from alone, and nothing is wrong with your brain.
+You studied last week, and today half your words look like strangers and the kana you "finished" takes a second too long to read. Nothing is wrong with your brain.
 
-What's usually going on is that "I can't remember Japanese" is really several different problems that feel the same. Forgetting a kana shape, forgetting a word, and freezing when you need a word in conversation have different causes, so they need different fixes. Doing more of the same study rarely helps. Working out *which* kind of forgetting you have usually does.
+If you're asking **why can't I remember Japanese**, the usual cause is studying by rereading instead of recalling, in long, infrequent sessions. "Forgetting Japanese" is five separate problems: shaky kana, words you only recognize, reliance on romaji, words you miss in speech, and freezing in conversation. Each needs a different fix, and finding yours matters more than studying harder.
 
 ## First, the part that's normal
 
@@ -36,7 +36,7 @@ Japanese adds some difficulties of its own for English speakers: three scripts, 
 
 **Symptom:** A word looks familiar on the card, but the next day you can't bring it to mind from its English meaning.
 
-**Likely cause:** Rereading. Looking at a word and its translation side by side makes it *feel* known without you ever practicing pulling it out of memory. The familiarity is real, but it isn't the same as being able to recall the word.
+**Likely cause:** Rereading. Looking at a word and its translation side by side makes it *feel* known without you ever practicing pulling it out of memory. The familiarity is real, but it isn't the same as being able to recall the word. In a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who took recall tests on a passage retained substantially more on tests two days or a week later than students who restudied it, even though restudying made students more confident.
 
 **Fix:** Always hide the answer before you try. Test both directions: Japanese to meaning, and meaning to Japanese. Add fewer words: five words you can actually recall are worth more than twenty you only recognize. There's a full routine for this in [how to memorize Japanese words](/best-way-to-memorize-japanese-words/).
 
@@ -44,7 +44,7 @@ Japanese adds some difficulties of its own for English speakers: three scripts, 
 
 **Symptom:** You know *konnichiwa*, but you hesitate over こんにちは, and you're not sure why it ends in は rather than わ.
 
-**Likely cause:** Learning through romaji means you've memorized an English-letter spelling, not the Japanese. Every time you meet the real script, it's a different and weaker memory. (The は here is the topic particle, which is pronounced *wa*.)
+**Likely cause:** Learning through romaji means you've memorized an English-letter spelling, not the Japanese. Every time you meet the real script, it's a different and weaker memory. (The は here is the topic particle, which is pronounced *wa*; Japan's official [Modern Kana Usage rules](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html) list こんにちは itself as an example of the particle written は.)
 
 **Fix:** Drop romaji as soon as you can read hiragana, even slowly. Slow reading in kana builds the right memory, and fast reading in romaji builds the wrong one.
 

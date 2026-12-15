@@ -3,7 +3,7 @@ title: "Can't Remember Hiragana? Write It, Don't Just Look at It"
 app: everyday_japanese
 targetKeyword: how to memorize hiragana
 date: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-16
 tags: [Japanese, hiragana]
 cover:
 coverQuery: handwriting japanese notebook pen
@@ -12,7 +12,9 @@ lang: en
 draft: true
 ---
 
-You've gone through the hiragana chart a dozen times, but the moment you look away, さ and き blur together again. If that's you, the problem usually isn't your memory — it's that you're only **looking**.
+You've gone through the hiragana chart a dozen times, but the moment you look away, さ and き blur together again.
+
+The answer to **how to memorize hiragana** is to write, not just look: copy each character by hand in stroke order while saying its sound, then cover the model and write it again from memory. Five characters and ten minutes a day, with yesterday's misses reviewed first, works better than rereading the chart.
 
 ## Why looking isn't enough
 
@@ -24,7 +26,7 @@ Hiragana makes this harder because it's a brand-new script. Unlike letters you a
 
 When you write a character by hand, three things happen at once:
 
-- **Active recall** — to write it, you have to retrieve the shape from memory. That retrieval is what strengthens the memory.
+- **Active recall** — to write it, you have to retrieve the shape from memory. That retrieval is what strengthens the memory. In a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who practiced recalling prose passages retained substantially more on tests two days and a week later than students who restudied them.
 - **Motor memory** — the movement of each stroke gets stored alongside the shape, giving you an extra cue for telling similar characters apart.
 - **Attention** — it's hard to zone out while writing. Those few seconds go entirely to that one character.
 

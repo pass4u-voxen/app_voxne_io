@@ -3,7 +3,7 @@ title: "Hiragana Stroke Order: The Rules, the Tricky Characters, and How to Prac
 app: everyday_japanese
 targetKeyword: hiragana stroke order
 date: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-16
 tags: [Hiragana, Japanese Handwriting, Stroke Order]
 description: "Hiragana stroke order made simple: the few rules behind all 46 characters, the ones beginners get wrong, and a short way to practice them."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can draw a passable あ. Then you check a stroke-order chart and see that you've been starting it in the wrong place. Is that a real problem, or just pedantry?
+You can draw a passable あ, then a stroke-order chart shows you've been starting it in the wrong place.
 
-It matters more than it seems, and learning it is easier than it looks. **Hiragana stroke order** isn't 46 separate things to memorize. A handful of principles cover almost every character, and only a small group of exceptions need special attention.
+**Hiragana stroke order** is the standard sequence, direction and ending of each pen stroke in a character. It isn't 46 separate things to memorize: top to bottom, left to right, horizontal before a crossing vertical, and small dots usually last cover almost every character. The best-known exception is も, whose vertical stroke comes first.
 
 ## Why stroke order matters (even if the result looks the same)
 
@@ -28,7 +28,7 @@ A fixed sequence also turns each character into a short, repeatable movement, wh
 
 ## The basic rules
 
-These come from the same tradition as kanji stroke order.
+Hiragana [developed from cursive forms of kanji](https://en.wikipedia.org/wiki/Hiragana) (あ, for example, comes from 安), so the basic hiragana rules come from the same tradition as kanji stroke order.
 
 1. **Top to bottom.** Upper parts are written before lower parts. In さ, the horizontal line comes first and the bottom curve last.
 2. **Left to right.** In い, the longer left stroke comes before the shorter right one. In に, the vertical on the left comes before the two short horizontals.
@@ -38,7 +38,7 @@ These come from the same tradition as kanji stroke order.
 
 ## The characters beginners get wrong most often
 
-Here are the ones to check against a stroke-order chart first. Stroke counts follow the standard school forms.
+Check these characters against a stroke-order chart first. Stroke counts follow the standard school forms.
 
 1. **あ (a), 3 strokes.** Horizontal, then the vertical that curves slightly, then the big looping stroke. Many learners start with the loop.
 2. **か (ka), 3 strokes.** First the stroke that goes across and then hooks down, then the separate slanted stroke through the middle, then the dot on the right, last.
@@ -59,7 +59,7 @@ Stroke order sticks through repetition with feedback, not staring at a chart:
 
 1. **Watch it once.** Use an animated stroke-order chart or a video. A static chart with tiny numbered arrows is easy to misread. Seeing the stroke actually move is clearer.
 2. **Write it slowly three times, saying the sound.** Count the strokes out loud if that helps: "a: one, two, three."
-3. **Cover the model and write it from memory.** This is the step that actually tests you. If you hesitate over which stroke comes next, you haven't learned it yet.
+3. **Cover the model and write it from memory.** This is the step that actually tests you, and recalling also strengthens memory: in a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), practicing recall beat restudying on delayed tests. If you hesitate over which stroke comes next, you haven't learned it yet.
 4. **Check against the model.** Compare the order and the endings, not just the shape.
 5. **Group the look-alikes.** Practice ね, れ, わ together, ぬ and め together, は and ほ together. Contrast teaches faster than isolation.
 

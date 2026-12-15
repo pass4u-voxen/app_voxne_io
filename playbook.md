@@ -60,19 +60,22 @@ Google penalizes low‑value, mass‑produced AI content (Helpful Content system
 
 - **Answer the query fully and concretely.** Real explanations, real steps, correct facts. No filler, no padding, no "in today's fast‑paced world."
 - **Length:** ~700–1100 words. Long enough to be complete, not bloated.
-- **Structure:** a short hook that names the reader's situation → `##` H2 sections (at least three, so the mid‑article banner has a natural break to sit in) → numbered steps or lists where useful → a soft close. Bold the key terms.
+- **Structure:** answer first (see below) → `##` H2 sections (at least three, so the mid‑article banner has a natural break to sit in) → numbered steps or lists where useful → a soft close. Bold the key terms.
 - **Accuracy is non‑negotiable** for how‑tos: stroke order, romanization, steps must be correct.
 - **No overclaiming.** No "learn in 3 days," no guarantees, no made‑up stats, studies, or reviews. Psychology/wellness claims stay modest and everyday ("many children find it calming"), never clinical.
+- **Cite real sources (1–3 per post).** Link primary or authoritative sources inline for the claims that need them (official bodies like the National Institute of Korean Language, NHS/NIH, tourism boards, museums, universities, peer‑reviewed papers). Write it as one citable sentence: "According to the [source](url), …". **Open every URL and confirm it loads and actually says what you attribute to it.** If you can't verify it, leave it out. Never invent a URL, study, number or year.
 - **Zero promotion.** Re‑read the finished article: if any sentence could only have been written by the app's maker, cut it.
 
 Read `content/posts/2026-10-30-coloring-games-for-kids.md` as the reference for tone, density, and how to stay on the topic without pitching.
 
-### Recommended structure
-1. **Hook (2–4 sentences):** name the exact situation or question the searcher has.
+### Recommended structure (answer‑first, for Google and AI answer engines — see `aeo-geo.md`)
+1. **Direct answer first.** At most one sentence naming the reader's situation, then a self‑contained **40–60 word answer** to the query, containing the exact `targetKeyword`, written so an AI assistant could quote it with no other context ("X is Y" / "To do X, do Y"). No long scene‑setting before the answer.
 2. **The insight** that reframes the problem (why the obvious approach falls short, or what's really going on).
 3. **The substance** — concrete, specific, numbered where it helps. This is most of the article.
 4. **Practical guidance** — what to look for, how to make it a habit, what to try. Generic activity/tool descriptions are fine here; our app is not.
 5. **Close:** one small, doable action for today.
+
+**Section rules:** prefer H2s phrased the way people ask ("Why does ㄹ change sound?", "How do you write ㅁ?") where natural. Every section must make sense on its own: never open a section with "This/That/It/They/Above" pointing back to the previous section — name the subject again.
 
 ---
 
@@ -110,6 +113,12 @@ Default is `draft: false` (publishes immediately). Set `draft: true` and let a h
 - **paintrip** posts that touch stress/anxiety/mood (YMYL) — safest to review.
 - **brawlcoloring** posts naming Supercell/Brawl Stars heavily (trademark).
 If unsure, default to publishing; these two niches are the only ones that benefit from a review pass.
+
+---
+
+## Updating old posts
+
+When you substantially revise an existing post (new facts, sources, rewritten sections), set `updated:` to today. **Never change `updated` without a real content change.**
 
 ---
 

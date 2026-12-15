@@ -3,7 +3,7 @@ title: "Small Ya Yu Yo in Japanese: How to Read, Write and Romanize きゃ, し�
 app: everyday_japanese
 targetKeyword: small ya yu yo in Japanese
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-16
 tags: [Hiragana, Katakana, Beginner Japanese]
 description: "Small ya yu yo in Japanese explained: how きゃ, しゅ and ちょ merge into one beat, the full combination chart, romanization, and how to write small kana by hand."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You've learned the hiragana chart, and then a word like **きょう** shows up. You can read き and you can read よ, so you say *ki-yo-u*, and you're wrong. The よ is smaller than usual, and that size difference changes the whole word. It means "today," and it's pronounced *kyō*.
+You've learned the hiragana chart, and now everyday words like **きょう**, **しゃしん** (photo), **でんしゃ** (train) and **とうきょう** contain kana that are smaller than usual.
 
-Those little ゃ, ゅ and ょ appear in an enormous number of everyday words, from **しゃしん** (photo) to **でんしゃ** (train) to the city name **とうきょう**. They're one of the first things that trip up learners who otherwise read kana well, and one of the easiest to fix once the rule clicks.
+**Small ya yu yo in Japanese** (ゃ, ゅ, ょ) combine with an i-column kana such as き, し or ち to make a single one-beat sound called yōon: きゃ is *kya*, しゅ is *shu*, ちょ is *cho*. So **きょう** ("today") is read *kyō*, not *ki-yo-u*. Size changes meaning: **びょういん** is hospital, **びよういん** is beauty salon.
 
 ## The key idea: two characters, one beat
 
@@ -34,7 +34,7 @@ The size really does carry meaning. A classic pair:
 - **びよういん** (*biyōin*): beauty salon
 - **びょういん** (*byōin*): hospital
 
-Same characters, one size difference, very different afternoon. Likewise **じゆう** (*jiyū*, freedom) versus **じゅう** (*jū*, ten), and **きよう** (*kiyō*, skillful) versus **きょう** (*kyō*, today).
+Same characters, one size difference, very different afternoon. Japan's official spelling rules, the [Modern Kana Usage (現代仮名遣い)](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai1.html) Cabinet notice, list yōon such as しゃかい and state that the や, ゆ, よ used for them should be written small wherever possible. Likewise **じゆう** (*jiyū*, freedom) versus **じゅう** (*jū*, ten), and **きよう** (*kiyō*, skillful) versus **きょう** (*kyō*, today).
 
 ## Which kana can take small ya, yu, yo
 
@@ -66,7 +66,7 @@ Three rows behave differently in the common **Hepburn** system, because し, ち
 2. **ち row:** ちゃ *cha*, ちゅ *chu*, ちょ *cho*
 3. **じ row:** じゃ *ja*, じゅ *ju*, じょ *jo*
 
-You may also see **Kunrei** romanization, used in some Japanese textbooks, which writes these as *sya*, *tya* and *zya*. Both refer to the same sounds. Most dictionaries, signs and learning materials aimed at English speakers use Hepburn.
+You may also see **Kunrei** romanization, used in some Japanese textbooks, which writes these as *sya*, *tya* and *zya*. Both refer to the same sounds. Kunrei spellings come from Japan's 1954 Cabinet notice on romanization, which a [new Cabinet notice in December 2025](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf) replaced; its main table now writes シャ and チャ as *sha* and *cha*. Most dictionaries, signs and learning materials aimed at English speakers use Hepburn.
 
 Combinations often pair with long vowels and small tsu, so it helps to see them together:
 

@@ -3,7 +3,7 @@ title: "How to Read and Write Korean: The Sound Rules That Connect Spelling and 
 app: daily_hangul
 targetKeyword: how to read and write Korean
 date: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-16
 tags: [Korean, Hangul, Pronunciation]
 description: "How to read and write Korean once you know Hangul: why words sound different from their spelling, the five sound rules to learn, and how to practice both."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-You've learned the letters. You can sound out 가, 나, 다 without hesitating. Then you try to read a real word, like 한국어 or 감사합니다, and what comes out of your mouth doesn't match what you hear from a native speaker. Or you listen to a word, write it the way it sounds, and get the spelling wrong.
+You can sound out 가, 나, 다, but real words like 한국어 or 감사합니다 don't come out the way native speakers say them, and words you write by ear come out misspelled.
 
-Nothing is wrong with your ear. **Reading and writing Korean** are two directions across the same small gap: Korean spelling shows what a word *is*, and pronunciation shows how it's *said* when it sits next to other sounds. That gap is covered by a handful of regular rules. Learn them, and both reading and writing start to line up.
+Learning **how to read and write Korean** takes two steps: decode each syllable block, then learn the sound rules linking spelling to speech. Key rules: final consonants collapse to seven sounds, finals link into silent ㅇ, ㄱ/ㄷ/ㅂ nasalize before ㄴ or ㅁ, ㄴ and ㄹ become ㄹㄹ, and ㅎ aspirates its neighbor. Reading applies the rules; writing reverses them.
 
 ## Why spelling and sound drift apart
 
-Hangul is very close to phonetic, but it isn't a pure sound recording. Korean spelling keeps each word part looking the same wherever it appears. Take **옷** (*ot*, "clothes"):
+Korean spelling shows what a word *is*, and pronunciation shows how it's *said* when it sits next to other sounds. Hangul is very close to phonetic, but it isn't a pure sound recording. Article 1 of the official [Hangul spelling rules](https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0001) from the National Institute of Korean Language says standard Korean is written as it sounds, but in a way that fits the grammar, so Korean spelling keeps each word part looking the same wherever it appears. Take **옷** (*ot*, "clothes"):
 
 - 옷 on its own sounds like *ot*.
 - 옷이 ("clothes" + subject marker) sounds like *osi*.
@@ -41,11 +41,11 @@ That last pair trips up many beginners: **ㅇ is silent at the top and pronounce
 
 ## Five sound rules that cover most surprises
 
-These five rules explain most of the moments where a word "doesn't sound like it's spelled." Learn them in this order; each is common enough that you'll meet it in your first week of real words.
+Korean's five core sound rules explain most of the moments where a word "doesn't sound like it's spelled." Learn them in this order; each is common enough that you'll meet it in your first week of real words.
 
 ### 1. Final consonants collapse to seven sounds
 
-At the bottom of a block, Korean only allows seven sounds: **ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ**. Every other final consonant folds into one of them:
+At the bottom of a block, Korean only allows seven sounds: **ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ**. Article 8 of the [Standard Pronunciation rules](https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002) states this directly: only these seven consonants are pronounced as final sounds. Every other final consonant folds into one of them:
 
 - ㅋ, ㄲ → ㄱ: 부엌 sounds like *bu-eok*, 밖 like *bak*
 - ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ → ㄷ: 옷 is *ot*, 낮 is *nat*

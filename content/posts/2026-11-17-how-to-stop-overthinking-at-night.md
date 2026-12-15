@@ -3,7 +3,7 @@ title: "How to Stop Overthinking at Night: Practical Ways to Quiet a Busy Mind B
 app: paintrip
 targetKeyword: how to stop overthinking at night
 date: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-16
 tags: [Sleep, Overthinking, Evening Routine]
 description: "Wondering how to stop overthinking at night? Why thoughts get louder when the lights go off, and calm, practical steps to settle your mind before bed."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: true
 ---
 
-The day goes fine. Then you turn off the light, and your mind picks up a conversation from this afternoon, an email you haven't answered, and something awkward you said three years ago. An hour later you're still awake, replaying it all and annoyed that you can't stop.
+You turn off the light, and your mind replays this afternoon's conversation, an unanswered email, and something awkward you said three years ago.
 
-If you're searching for **how to stop overthinking at night**, the first useful thing to know is that trying harder to stop usually backfires. Telling yourself "don't think about it" keeps the topic in view. What tends to work better is giving your thoughts somewhere else to go, earlier and more gently.
+**How to stop overthinking at night:** don't fight the thoughts; telling yourself "don't think about it" keeps them in view. Write a brain dump and a specific to-do list before bed, keep a notepad by the bed, give your mind a dull task such as cognitive shuffling, and get up for a calm activity if sleep won't come.
 
 ## Why thoughts get louder at night
 
@@ -33,7 +33,7 @@ Many night-time thoughts are really daytime thoughts that never got handled. Giv
 
 1. **Do a 10-minute "brain dump" an hour or two before bed.** Write down everything on your mind: tasks, worries, half-finished ideas. Don't organize it yet.
 2. **Turn worries into next steps.** For each item, write one small action and roughly when you'll do it ("reply to Sam: Thursday morning"). If there's nothing you can do, write "nothing to do tonight." That's an answer too.
-3. **Write tomorrow's to-do list.** A short list for the next day tells your mind those tasks have a plan, so it doesn't need to keep rehearsing them.
+3. **Write tomorrow's to-do list.** A short list for the next day tells your mind those tasks have a plan, so it doesn't need to keep rehearsing them. In a [2018 sleep-lab study](https://pubmed.ncbi.nlm.nih.gov/29058942/) of 57 young adults, those who spent five minutes writing a to-do list at bedtime fell asleep significantly faster than those who wrote about tasks they had already completed, and the more specific the list, the faster they fell asleep.
 4. **Close the notebook.** Physically closing it is a small signal that the thinking part of the day is done.
 
 Keep a notepad and pen next to the bed as well. If a new thought shows up after lights out, jot down a few words and let it go. It's on paper, so you don't have to hold onto it.
@@ -64,7 +64,7 @@ Coloring is a good example. You choose a color, fill a shape, and move to the ne
 What you do during the day also shapes your nights:
 
 - **Keep a regular wake-up time**, even after a poor night. It tends to make sleep more predictable over time.
-- **Watch late caffeine.** Coffee in the afternoon can keep some people more alert at bedtime than they expect.
+- **Watch late caffeine.** Coffee in the afternoon can keep some people more alert at bedtime than they expect. The [NHS advice on insomnia](https://www.nhs.uk/conditions/insomnia/) suggests waking up at the same time every day, not sleeping in after a bad night, and avoiding tea or coffee for at least 6 hours before going to bed.
 - **Leave a buffer.** Stop work messages and difficult conversations a while before bed when you can.
 - **Handle stress in the daytime too.** Short resets during the day mean less is stored up for the night. The guide on [how to calm down when stressed](/how-to-calm-down-when-stressed/) has a few simple ones.
 

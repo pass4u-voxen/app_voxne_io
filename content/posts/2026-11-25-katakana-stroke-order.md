@@ -3,7 +3,7 @@ title: "Katakana Stroke Order: The Rules, the Look-Alikes, and the Strokes Peopl
 app: everyday_japanese
 targetKeyword: katakana stroke order
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-16
 tags: [Katakana, Japanese Handwriting, Stroke Order]
 description: "Katakana stroke order made clear: the rules behind every character, the ones beginners write backwards, and a short way to practice them by hand."
 cover:
@@ -12,15 +12,15 @@ lang: en
 draft: false
 ---
 
-Katakana looks like it should be easy to write. Most characters are two or three short, straight strokes, and nothing loops. Yet it's exactly that simplicity that causes trouble: with so little on the page, the *order and direction* of each stroke is most of what makes one character different from another.
+Katakana looks easy to write, since most characters are two or three short, straight strokes with no loops, but with so little on the page, the *order and direction* of each stroke is most of what makes one character different from another.
 
-The good news is that **katakana stroke order** follows a small set of rules. Learn those, plus a dozen characters that bend them or get confused, and the rest takes care of itself.
+**Katakana stroke order** follows six rules: write top to bottom, left to right, horizontal before a crossing vertical, a left-falling ノ stroke before what it attaches to, and small dots last, then finish each stroke with the right stop, flick or sweep. Learn those, plus about a dozen look-alikes such as シ and ツ, and the rest follows.
 
 ## Why order matters more in katakana than you'd expect
 
 In hiragana, a wrong stroke order mostly makes a character look a bit off. In katakana it can turn one character into another. シ (*shi*) and ツ (*tsu*), ン (*n*) and ソ (*so*), ク (*ku*) and ケ (*ke*): the strokes are almost the same, and the difference lives in where each one starts and which way it travels.
 
-Katakana also came from pieces of kanji (カ from 加, ロ from 口), and its stroke order follows the same tradition, so getting it right now is a head start on kanji later.
+Katakana also [came from pieces of kanji](https://en.wikipedia.org/wiki/Katakana) (カ from the left side of 加, ロ from 口), and its stroke order follows the same tradition, so getting it right now is a head start on kanji later.
 
 If you've already learned [hiragana stroke order](/hiragana-stroke-order/), you know most of the principles. Katakana uses the same ones, just with straighter lines.
 
@@ -54,7 +54,7 @@ One more detail: the **long-vowel mark ー** is a single stroke written left to 
 
 ## How to practice without turning it into a chore
 
-Stroke order sticks through doing, with a check at the end, not through looking at charts.
+Stroke order sticks through doing, with a check at the end, not through looking at charts. In a [2008 study in the *Journal of Cognitive Neuroscience*](https://pubmed.ncbi.nlm.nih.gov/18201124/), adults who learned new characters by writing them with a pen were better, for several weeks, at telling them apart from their mirror images than adults who learned them on a keyboard.
 
 1. **Watch the stroke move once,** then write it slowly three times, saying the sound and counting strokes: "ka: one, two."
 2. **Practice in contrast groups.** シ/ツ/ン/ソ together, ナ/メ together, ク/タ/ケ together, コ/ユ/ヨ/ロ together. Writing them side by side forces you to feel the difference.

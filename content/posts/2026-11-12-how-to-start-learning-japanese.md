@@ -3,7 +3,7 @@ title: "How to Start Learning Japanese: A Beginner's First Four Weeks"
 app: everyday_japanese
 targetKeyword: how to start learning Japanese
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-16
 tags: [Japanese for Beginners, Study Plan, Language Learning]
 description: "Wondering how to start learning Japanese? Follow a realistic four-week plan for sounds, hiragana, useful phrases, listening, and review."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-You want to learn Japanese, but every beginner resource seems to offer a different starting point: memorize kanji, watch anime, buy a textbook, or download flashcards. If you're wondering **how to start learning Japanese**, the most useful first step is to choose a small sequence of skills rather than attempt everything at once.
+You want to learn Japanese, but every beginner resource seems to offer a different starting point: memorize kanji, watch anime, buy a textbook, or download flashcards.
 
-A sensible beginning combines **listening, hiragana, useful phrases, and regular recall**. You can add more grammar, katakana, and kanji gradually. The goal of the first month is not fluency; it is to establish a routine that makes the next month easier.
+If you're wondering **how to start learning Japanese**, begin with the sounds and the five vowels, learn hiragana in small groups by writing it from memory, and pair it with a few everyday phrases. Over the first four weeks, add simple sentence patterns, katakana and a short self-introduction, practicing about twenty minutes a day.
 
 ## Start with sounds, not a giant vocabulary list
 
-Japanese has five basic vowels, commonly represented as *a, i, u, e,* and *o*. Their pronunciation differs somewhat from familiar English approximations. Listen to recordings from a reliable beginner course and imitate short syllables rather than relying on romanized spellings alone.
+A sensible beginning combines **listening, hiragana, useful phrases, and regular recall**, and adds more grammar, katakana, and kanji gradually. Japanese has five basic vowels, commonly represented as *a, i, u, e,* and *o*. Their pronunciation differs somewhat from familiar English approximations. Listen to recordings from a reliable beginner course and imitate short syllables rather than relying on romanized spellings alone.
 
 Notice that Japanese rhythm is organized around morae, or timing units. For example, a long vowel takes more time than a short vowel. You do not need to master pitch accent immediately, but it is worth listening carefully from the beginning.
 
@@ -52,7 +52,7 @@ Now introduce a few sentence patterns. For instance:
 - これは本です。(*Kore wa hon desu.*) — This is a book.
 - 水を飲みます。(*Mizu o nomimasu.*) — I drink water.
 
-The particle は in the first sentence is written *ha* in the kana chart but pronounced *wa* when used as the topic marker. The object particle を is generally pronounced *o*. Learning these distinctions early prevents confusion later.
+The particle は in the first sentence is written *ha* in the kana chart but pronounced *wa* when used as the topic marker. The object particle を is generally pronounced *o*. Japan's official kana spelling rules, [Modern Kana Usage](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html) published by the Agency for Cultural Affairs, list writing the particles は and を this way as a special case based on writing convention. Learning these distinctions early prevents confusion later.
 
 Avoid building sentences by translating English word by word. Japanese word order and particles work differently. A beginner textbook or structured course can explain why each example is formed the way it is.
 
@@ -68,7 +68,7 @@ If the two scripts still blur together, consult [the practical comparison of kat
 
 ## Week 4: Make your first useful conversation
 
-At this point, practice introducing yourself, asking a simple question, and answering it. You might prepare a short exchange about your name, interests, or what you like to eat.
+By week 4, practice introducing yourself, asking a simple question, and answering it. You might prepare a short exchange about your name, interests, or what you like to eat.
 
 Keep the language within what you have actually learned. A three-sentence conversation you understand is more useful than a polished paragraph you can only recite from memory.
 
@@ -78,7 +78,7 @@ You can also begin recognizing a few high-frequency kanji in context. Do not ass
 
 ## A daily routine that fits into twenty minutes
 
-Consistency is easier when each session has a clear end. Try this flexible plan:
+The goal of the first month is not fluency; it is to establish a routine that makes the next month easier. Consistency is easier when each session has a clear end. Try this flexible plan:
 
 1. **Five minutes:** listen and repeat a short dialogue.
 2. **Five minutes:** review yesterday's kana or vocabulary without looking at answers.

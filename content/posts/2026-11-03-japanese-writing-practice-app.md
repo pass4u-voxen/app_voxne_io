@@ -3,7 +3,7 @@ title: "Japanese Writing Practice App: What to Look For Before You Download"
 app: everyday_japanese
 targetKeyword: Japanese writing practice app
 date: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-16
 tags: [Japanese Writing, Language Learning, Beginner Tips]
 description: "Choosing a Japanese writing practice app? Learn which features matter for kana, handwriting feedback, recall, and a realistic daily routine."
 cover:
@@ -12,15 +12,15 @@ lang: en
 draft: false
 ---
 
-You can recognize あ on a flashcard, but when someone asks you to write it, your pen stops. Or perhaps you've memorized the kana chart yet still confuse シ and ツ when you try to produce them yourself. If that sounds familiar, a **Japanese writing practice app** may be useful—but only if it makes you write rather than merely tap the correct answer.
+You can recognize あ on a flashcard, but when someone asks you to write it, your pen stops.
 
-The right tool depends on what you want to produce: individual kana, readable words, or full sentences. Before downloading anything, use the checklist below to distinguish actual handwriting practice from another recognition quiz.
+A good **Japanese writing practice app** is one that makes you produce hiragana and katakana from memory, not just tap the right answer. Look for replayable stroke-order demonstrations, a blank writing area with the model hidden, specific feedback on stroke errors, dictation from sound prompts, and review of the characters you personally miss.
 
 ## Recognition is not the same as writing
 
 A multiple-choice question asks, “Which symbol is *ka*?” Writing asks you to retrieve the symbol, choose its strokes, and produce it without the answer in front of you. Those are different tasks.
 
-Recognition practice is useful. It helps you connect shapes and sounds quickly. But if your goal is to handwrite Japanese, you also need **production practice**: seeing a sound or word, writing it, and checking what you produced. An app that only asks you to trace a glowing outline may feel productive without testing whether you can remember the character independently.
+Recognition practice is useful. It helps you connect shapes and sounds quickly. Handwriting seems to feed back into recognition, too: in a [study of preschool children by Longcamp and colleagues (2005)](https://pubmed.ncbi.nlm.nih.gov/15823243/), the older children who learned letters by copying them by hand later recognized them better than those who learned by typing. But if your goal is to handwrite Japanese, you also need **production practice**: seeing a sound or word, writing it, and checking what you produced. An app that only asks you to trace a glowing outline may feel productive without testing whether you can remember the character independently.
 
 A good practice session uses three modes in sequence:
 
@@ -28,9 +28,11 @@ A good practice session uses three modes in sequence:
 2. **Trace or copy:** write with the model visible to learn the movement.
 3. **Recall:** hide the model, hear or read a prompt, and write from memory.
 
-The third step is the one beginners often skip.
+The third step is the one beginners often skip, and it matters. In [Roediger and Karpicke's 2006 study](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who practiced recalling material retained substantially more on tests two days and one week later than students who spent the same time restudying it.
 
 ## Seven features worth checking
+
+The right tool depends on what you want to produce: individual kana, readable words, or full sentences. Use this checklist to distinguish actual handwriting practice from another recognition quiz.
 
 ### 1. A clear distinction between hiragana and katakana
 

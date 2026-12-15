@@ -3,7 +3,7 @@ title: "How to Memorize Katakana (When Hiragana Already Took Up All the Room)"
 app: everyday_japanese
 targetKeyword: how to memorize katakana
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-16
 tags: [Katakana, Learn Japanese, Japanese Handwriting]
 description: "How to memorize katakana after hiragana: use the shapes you already know, drill the look-alikes, and learn through loanwords you write by hand."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You learned hiragana, felt great about it, and then opened a page full of katakana. Same 46 sounds, completely different shapes, and somehow harder to hold onto. Characters that look like little sticks and corners slide out of memory, and シ and ツ look like the same smudge.
+You learned hiragana, then a page of katakana (the same 46 sounds in shapes of little sticks and corners) made シ and ツ look like the same smudge, which is the most common wall in early Japanese and says nothing about your memory.
 
-This is the most common wall in early Japanese, and it says nothing about your memory. **Katakana** is hard to memorize for specific reasons, and once you know them you can stop studying it the same way you studied hiragana.
+Here is **how to memorize katakana**: start with the characters that resemble their hiragana partners (カ, キ, ヘ, リ), drill look-alikes such as シ/ツ and ン/ソ side by side, learn the shapes inside loanwords like コーヒー and タクシー, and write a few characters from memory every day in short, spaced sessions.
 
 ## Why katakana is harder to keep than hiragana
 
@@ -54,7 +54,7 @@ Writing a pair five times in a row, alternating, does more than staring at them 
 
 ## Step 3: Learn katakana through words, not isolated characters
 
-Here's the advantage katakana gives you: most of the words written in it are **loanwords**, often from English, so you already know what they mean. That makes them perfect practice material. Instead of memorizing ホ as an abstract shape, write it inside a word you can guess:
+Katakana has one built-in advantage: most of the words written in it are **loanwords**, often from English, so you already know what they mean. Transcribing foreign words and loanwords is [katakana's most common use](https://en.wikipedia.org/wiki/Katakana). That makes them perfect practice material. Instead of memorizing ホ as an abstract shape, write it inside a word you can guess:
 
 - **ホテル** (hoteru): hotel
 - **タクシー** (takushī): taxi
@@ -83,7 +83,7 @@ A simple daily loop:
 4. **Write two loanwords** that use today's characters.
 5. **Start tomorrow with yesterday's circled ones.**
 
-Ten minutes is enough. Short daily sessions spaced over a week or two tend to hold far better than one long cram, and the act of forming each stroke yourself gives your memory a second route besides sight. Plain squared paper works well, and so does a handwriting app that shows each stroke's direction and then asks you to write the character unaided. What matters is that you produce the character, not just look at it.
+Ten minutes is enough. A [2013 review of ten study techniques](https://pubmed.ncbi.nlm.nih.gov/26173288/) in *Psychological Science in the Public Interest* gave its only "high utility" ratings to practice testing and distributed practice, which is what covering the chart and spreading sessions out amount to. Short daily sessions spaced over a week or two tend to hold far better than one long cram, and the act of forming each stroke yourself gives your memory a second route besides sight. Plain squared paper works well, and so does a handwriting app that shows each stroke's direction and then asks you to write the character unaided. What matters is that you produce the character, not just look at it.
 
 ## Practical tips that make a real difference
 

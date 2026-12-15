@@ -3,7 +3,7 @@ title: "Learn the Korean Alphabet First: Why It Pays Off and When to Move On"
 app: daily_hangul
 targetKeyword: learn Korean alphabet first
 date: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-16
 tags: [Hangul, Korean Alphabet, Learn Korean]
 description: "Should you learn the Korean alphabet first? Why Hangul before anything else saves time, what to skip, and a clear checklist for when you're ready to move on."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-You want to start Korean, and you've hit the first fork in the road. Some resources open with phrases in Latin letters, like *annyeonghaseyo*, so you can "start speaking on day one." Others insist you sit down and learn Hangul before anything else. If you only want to talk, the alphabet can feel like a detour.
+Some Korean resources open with romanized phrases like *annyeonghaseyo* so you can "start speaking on day one"; others insist on Hangul before anything else.
 
-It isn't. For almost everyone, the right call is to **learn the Korean alphabet first**, and the reason isn't tradition or strictness. It's that Hangul is small, logical and quick to learn, while the alternative quietly costs you months.
+If you're deciding whether to **learn Korean alphabet first**, the answer for almost everyone is yes. Hangul has 14 basic consonants and 10 basic vowels, and many learners can read slowly within a week or two of daily practice. Learning it first avoids romanization, which misrepresents Korean sounds, and unlocks the textbooks, subtitles and signs you'll actually use.
 
 ## Why "alphabet first" is the shortcut, not the long way
 
-With many languages, "learn the script first" really is a big ask. Japanese has two syllabaries and thousands of kanji. Chinese has no alphabet at all. Korean is different. **Hangul** was designed in the fifteenth century to be easy to learn, and it shows: 14 basic consonants, 10 basic vowels, and a few predictable combinations built from them. Many learners can read slowly within a week or two of steady daily practice.
+With many languages, "learn the script first" really is a big ask. Japanese has two syllabaries and thousands of kanji. Chinese has no alphabet at all. Korean is different. **Hangul** was designed in the fifteenth century to be easy to learn, and it shows: 14 basic consonants, 10 basic vowels (the [24 basic letters](https://www.korean.go.kr/eng_hangeul/principle/001.html) listed by the National Institute of Korean Language), and a few predictable combinations built from them. Many learners can read slowly within a week or two of steady daily practice.
 
 So the real comparison isn't "a short path vs. a long one." It's a short investment now vs. a slow tax later. Here's what that tax looks like.
 
@@ -28,7 +28,7 @@ Latin letters were never built for Korean, so romanization has to fake it. The v
 
 ### 2. There isn't even one romanization
 
-South Korea's official system is the Revised Romanization, but older systems and personal spellings are everywhere. The common surname **이** appears as *Lee*, *Yi* and *Rhee*. **박** shows up as *Park*, *Pak* and *Bak*. If you learn words through romanization, you're learning someone's spelling choice, not the word.
+South Korea's official system is the [Revised Romanization](https://www.korean.go.kr/front_eng/roman/roman_01.do), published by the National Institute of Korean Language, but older systems and personal spellings are everywhere. The common surname **이** appears as *Lee*, *Yi* and *Rhee*. **박** shows up as *Park*, *Pak* and *Bak*. If you learn words through romanization, you're learning someone's spelling choice, not the word.
 
 ### 3. Real Korean is written in Hangul
 
@@ -36,7 +36,7 @@ Textbooks past the first chapter, dictionaries, subtitles, menus, song lyrics, a
 
 ### 4. The alphabet teaches you pronunciation
 
-Hangul's letters map closely to sounds, and the consonant shapes even group related sounds into families: **ㄱ → ㅋ → ㄲ**, **ㄷ → ㅌ → ㄸ**, **ㅂ → ㅍ → ㅃ**. Learning to read them is also learning to hear the difference. You get a pronunciation course built into the writing.
+Hangul's letters map closely to sounds, and the consonant shapes even group related sounds into families: **ㄱ → ㅋ → ㄲ**, **ㄷ → ㅌ → ㄸ**, **ㅂ → ㅍ → ㅃ**. Learning to read them is also learning to hear the difference. You get a pronunciation course built into the writing. According to the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/002.html), the basic consonant letters were modeled on the shape of the speech organs, and stronger related sounds were written by adding a stroke, as ㄷ was made from ㄴ.
 
 ## What "first" should actually mean
 

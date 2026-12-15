@@ -3,7 +3,7 @@ title: "Hangul Stroke Order: A Beginner's Guide to Writing Korean Letters Correc
 app: daily_hangul
 targetKeyword: Hangul stroke order
 date: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-16
 tags: [Hangul, Korean Handwriting, Stroke Order]
 description: "Learn Hangul stroke order with clear rules for Korean consonants, vowels and syllable blocks, plus common mistakes and a practical writing drill."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can recognize Korean letters on a screen, yet your handwriting looks uneven. Maybe **ㄱ** turns into a disconnected corner, or the vowel in **고** ends up in the wrong place. Learning **Hangul stroke order** helps with both problems: it gives each letter a consistent movement and makes syllable blocks easier to arrange.
+You can recognize Korean letters, yet **ㄱ** turns into a disconnected corner or the vowel in **고** lands in the wrong place.
 
-You don't need to memorize dozens of isolated instructions. Start with a few patterns, then apply them to complete syllables.
+**Hangul stroke order** is the standard sequence and direction of pen movements for each Korean letter. Three patterns cover most letters: write top to bottom, write left to right, and don't lift the pen at every corner, so ㄱ is one stroke. Syllable blocks follow initial consonant → vowel → final consonant.
 
 ## What does stroke order mean in Hangul?
 
@@ -68,11 +68,11 @@ Start by contrasting four simple vowels:
 
 Notice **which way the small mark points** and **which part comes first**. This helps distinguish **ㅗ** from **ㅜ**.
 
-Add **ㅡ (eu)** and **ㅣ (i)** next. Each is one straight line: horizontal for **ㅡ**, vertical for **ㅣ**. Romanization is only a pronunciation hint; use Korean audio to learn the actual sounds.
+Add **ㅡ (eu)** and **ㅣ (i)** next. Each is one straight line: horizontal for **ㅡ**, vertical for **ㅣ**. Romanization is only a pronunciation hint; use Korean audio to learn the actual sounds. The spellings used here (*eo*, *eu*) follow the [Revised Romanization of Korean](https://www.korean.go.kr/front_eng/roman/roman_01.do) published by the National Institute of Korean Language.
 
 ## Write whole syllable blocks in the right order
 
-Hangul uses **syllable blocks**. Each block contains an initial consonant, a vowel and sometimes a final consonant called **batchim** (받침). Write them **initial → vowel → final**.
+Modern Hangul uses [24 basic letters, 14 consonants and 10 vowels](https://en.wikipedia.org/wiki/Hangul), arranged in **syllable blocks**. Each block contains an initial consonant, a vowel and sometimes a final consonant called **batchim** (받침). Write them **initial → vowel → final**.
 
 The vowel determines the layout:
 

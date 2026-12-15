@@ -12,5 +12,11 @@
   "postsPerFeed": 20,
   "posthogKey": "",
   "posthogHost": "https://us.i.posthog.com",
-  "gaMeasurementId": "G-RD5X6CVH5Q"
+  "gaMeasurementId": "G-RD5X6CVH5Q",
+  "indexNowKey": "028d5c860454b5f9a0ddf2572b48eb1d",
+  "orgSameAs": [
+    "https://hompy.voxen.io",
+    "https://insights.voxen.io"
+  ],
+  "authorPerson": null
 }

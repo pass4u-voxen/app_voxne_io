@@ -3,7 +3,7 @@ title: "Korean Syllable Blocks: The 6 Shapes Behind Every Hangul Word"
 app: daily_hangul
 targetKeyword: Korean syllable blocks
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [Hangul, Korean Alphabet, Korean Writing]
 description: "Korean syllable blocks explained: the three slots in every block, the six shapes they make, compound vowels, and how to take any block apart."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You've learned that Korean has 24 basic letters, which sounds manageable. Then you look at a real sentence and see hundreds of different-looking squares: 했, 읽, 과, 닭, 원. It's easy to feel like you've learned an alphabet but somehow ended up facing a set of characters.
+You've learned Korean's 24 basic letters, then a real sentence shows you hundreds of different-looking squares, like 했, 읽, 과, 닭 and 원, and it feels as if you've ended up facing a set of characters instead of an alphabet.
 
-You haven't. **Korean syllable blocks** look varied, but every one of them is built from the same small set of rules. Once you can see those rules, a block like 닭 stops being a new symbol to memorize and becomes four letters in a predictable arrangement.
+**Korean syllable blocks** are square units that each write one syllable, built from three slots: an initial consonant, a vowel, and an optional final consonant (batchim). The vowel's direction decides the layout, which gives just six block shapes. A block like 닭 is not a new symbol but four letters (ㄷ, ㅏ, ㄹ, ㄱ) in a predictable arrangement.
 
 ## The insight: every block has three slots
 
@@ -26,7 +26,7 @@ Each block is one syllable, and every syllable has the same three positions:
 
 That's the whole system. The variety you see comes from just two things: **which way the vowel points**, and **whether there's a final consonant**. Learn to answer those two questions and you can place or read any block.
 
-A useful sense of scale: Unicode contains **11,172** precomposed Hangul syllables (19 initial consonants × 21 vowels × 28 final options, counting "no final"). Most of those almost never appear in real text, and nobody memorizes them. You only need the rules that generate them.
+A useful sense of scale: according to the [Unicode Standard](https://www.unicode.org/versions/latest/core-spec/chapter-3/), there are **11,172** precomposed Hangul syllables (19 initial consonants × 21 vowels × 28 final options, counting "no final"). Most of those almost never appear in real text, and nobody memorizes them. You only need the rules that generate them.
 
 ## Step one: sort the vowels by direction
 
@@ -71,7 +71,7 @@ Some useful examples of each shape:
 
 ## Letters change shape to fit the square
 
-Here's the part beginners rarely get told: the same letter doesn't look identical in every block. Each block should fit roughly the same square, so letters stretch and shrink depending on how many neighbors they have.
+Beginners are rarely told that the same Hangul letter doesn't look identical in every block. Each block should fit roughly the same square, so letters stretch and shrink depending on how many neighbors they have.
 
 - In **가**, ㄱ's downward stroke usually slants or curves toward the lower left, leaving room for ㅏ.
 - In **고**, ㄱ is flatter and more squared off, because ㅗ is underneath it rather than beside it.

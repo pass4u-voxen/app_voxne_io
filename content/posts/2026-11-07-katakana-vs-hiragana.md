@@ -3,7 +3,7 @@ title: "Katakana vs Hiragana: How to Tell Them Apart and When Each Is Used"
 app: everyday_japanese
 targetKeyword: katakana vs hiragana
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-16
 tags: [Katakana, Hiragana, Japanese Writing, Beginners]
 description: "Katakana vs hiragana: same sounds, different jobs. How to tell them apart at a glance, when Japanese uses each, and how to practice both."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You've just started learning Japanese and found out there are two alphabets. Both have 46 basic characters, both cover exactly the same sounds, and some of the characters look almost identical. So the natural question is why both exist, and which one you're supposed to be reading at any given moment.
+You've just started learning Japanese and found out there are two kana scripts that cover exactly the same sounds, some with almost identical characters.
 
-The short answer: **hiragana and katakana are not two alphabets for two sets of sounds. They're two sets of letters for the same sounds, given different jobs.** Once you see the jobs, the "why" stops being confusing, and telling them apart gets a lot easier.
+The difference in **katakana vs hiragana** is their job, not their sounds: both are Japanese syllabaries with 46 basic characters for the same sounds. Hiragana is curvy and writes particles, verb endings and native words; katakana is angular and writes loanwords, foreign names, sound effects and emphasis. Most learners start with hiragana.
 
 ## Same sounds, different roles
 
@@ -34,7 +34,7 @@ What differs is how each one is used.
 **Katakana** is the "marked" script. It's used for:
 
 1. **Loanwords** from other languages: コーヒー (*kōhī*, coffee), テレビ (*terebi*, TV), ホテル (*hoteru*, hotel).
-2. **Foreign names and places**: your own name, if it isn't Japanese, will almost always be written in katakana.
+2. **Foreign names and places**: your own name, if it isn't Japanese, will almost always be written in katakana. Japan's official guideline for this, the 1991 Cabinet notice *Gairaigo no Hyōki* published by the [Agency for Cultural Affairs](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun02.html) (in Japanese), covers how loanwords and foreign place and personal names are written in katakana.
 3. **Sound effects and onomatopoeia**, especially in manga.
 4. **Emphasis**, a bit like italics in English, and some technical uses such as the names of plants and animals in scientific writing.
 

@@ -3,7 +3,7 @@ title: "How to Write Kanji for Beginners: The Stroke Order Rules and Building Bl
 app: everyday_japanese
 targetKeyword: how to write kanji for beginners
 date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-16
 tags: [Kanji, Stroke Order, Beginner Japanese]
 description: "How to write kanji for beginners: seven stroke order rules, the radicals that repeat everywhere, and a first set of 15 kanji to write by hand."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can read hiragana, maybe katakana, and now the kanji are staring back at you: dense, intricate, and seemingly endless. Copying one character stroke by stroke feels like drawing a tiny picture from memory, and the thought of doing that two thousand times is enough to make anyone close the textbook.
+You can read hiragana, maybe katakana, and now kanji look endless: Japan's official [List of Jōyō Kanji](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf), the government's guide for everyday writing, contains 2,136 characters.
 
-Here is the good news: **kanji are not two thousand separate drawings.** They are built from a small set of repeating parts, written according to a handful of consistent rules. Once you learn the rules and the parts, a new kanji stops being a picture to memorize and becomes a combination of things you already know how to write.
+The short answer to **how to write kanji for beginners** is: learn the seven stroke order rules (top to bottom, left to right, horizontal before vertical, and so on), the three stroke endings, and a few repeating radicals, then write simple, common kanji such as 一, 十, 人 and 口 by hand in a grid, from memory.
 
 ## Why stroke order matters more than it seems
 
@@ -52,7 +52,7 @@ You don't need calligraphy-level control. Just notice which ending each stroke h
 
 ## Radicals: the parts that repeat everywhere
 
-A **radical** is a component that shows up across many kanji, often hinting at meaning. Learn a few early and new characters start to look familiar:
+**Kanji are not two thousand separate drawings.** They are built from a small set of repeating parts, and once you know the parts, a new kanji stops being a picture to memorize and becomes a combination of things you already know how to write. A **radical** is a component that shows up across many kanji, often hinting at meaning. Learn a few early and new characters start to look familiar:
 
 - **亻 (person, on the left):** 休 (rest) is a person next to a tree, 木. A convenient image: someone leaning against a tree.
 - **氵 (water):** three short strokes on the left, found in 海 (sea), 池 (pond), 泳 (swim).

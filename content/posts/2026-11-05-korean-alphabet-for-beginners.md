@@ -3,7 +3,7 @@ title: "Korean Alphabet for Beginners: How Hangul's 24 Letters Fit Together"
 app: daily_hangul
 targetKeyword: Korean alphabet for beginners
 date: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-16
 tags: [Korean Alphabet, Hangul, Learn Korean]
 description: "Korean alphabet for beginners: the 14 consonants and 10 vowels, the simple logic behind their shapes, and a sensible order to learn them in."
 cover:
@@ -14,19 +14,19 @@ draft: false
 
 You open a Korean alphabet chart and see forty-odd symbols in a grid, with no hint about where to start.
 
-Here's the good news for anyone looking for the **Korean alphabet for beginners**: Hangul is not a random set of shapes. It was designed in the 15th century, under King Sejong, to be learnable, and most of its letters are built from a handful of basic forms. Once you see that system, the chart shrinks from forty things to memorize into about a dozen ideas.
+The **Korean alphabet for beginners** comes down to 24 basic letters: 14 consonants and 10 vowels, designed under King Sejong in the 15th century. Five basic consonant shapes copy the speech organs, and most others add a stroke; the vowels combine a horizontal line, a vertical line and a short mark. Letters then stack into syllable blocks.
 
 ## Learn the families, not the grid
 
-A chart arranges letters alphabetically. Your memory works better with **relationships**. In Hangul, many consonants are a basic shape with one or two extra strokes, and most vowels are a long line with one or two short marks attached.
+Hangul is not a random set of shapes. It was designed to be learnable, and once you see the system, the chart shrinks from forty things to memorize into about a dozen ideas. A chart arranges letters alphabetically. Your memory works better with **relationships**. In Hangul, many consonants are a basic shape with one or two extra strokes, and most vowels are a long line with one or two short marks attached.
 
 So instead of asking "what is this letter?", ask "what is this letter **built from**?"
 
-The modern alphabet has **24 basic letters: 14 consonants and 10 vowels**. Doubled consonants and combined vowels bring the commonly taught total to 40, but those are built from the 24 and come later.
+The modern alphabet has **24 basic letters: 14 consonants and 10 vowels**. The [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/001.html) lists these 24 basic consonants and vowels plus 16 compound ones: doubled consonants and combined vowels, which bring the commonly taught total to 40. Those are built from the 24 and come later.
 
 ## The 14 basic consonants, in five families
 
-According to the original explanation of the script, the five basic consonant shapes were modeled on the **speech organs** used to make each sound:
+According to the original explanation of the script, as summarized by the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/002.html), the five basic consonant shapes were modeled on the **speech organs** used to make each sound:
 
 | Family | Basic shape | Built from it | Hint |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Notice the pattern: **an extra stroke usually means a stronger sound**. ㄱ beco
 Two details trip up most beginners:
 
 1. **ㅇ has two jobs.** At the start of a syllable it is silent (아 is just *a*). At the end of a syllable it sounds like *ng* (방 is *bang*).
-2. **Romanization is approximate.** ㄱ is written *g* before a vowel and *k* at the end of a syllable in the official Revised Romanization, and the real sound sits somewhere between English g and k. Use native audio for every letter; the Latin letters are only a reminder.
+2. **Romanization is approximate.** ㄱ is written *g* before a vowel and *k* at the end of a syllable in the official [Revised Romanization](https://www.korean.go.kr/front_eng/roman/roman_01.do), and the real sound sits somewhere between English g and k. Use native audio for every letter; the Latin letters are only a reminder.
 
 ## The 10 basic vowels: three strokes and a rule
 

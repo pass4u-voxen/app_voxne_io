@@ -3,7 +3,7 @@ title: "Korean Batchim Explained: The 7 Final Sounds and How to Write Them"
 app: daily_hangul
 targetKeyword: Korean batchim
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 tags: [Hangul, Korean Pronunciation, Korean Writing]
 description: "Korean batchim made simple: why 27 spellings collapse into 7 final sounds, how they shift before a vowel, and how to write a final consonant in a block."
 cover:
@@ -12,21 +12,21 @@ lang: en
 draft: false
 ---
 
-You've learned the letters, you can read 가, 나, 다, and then a word like 옷 shows up. It's spelled with ㅅ, an *s* letter, but it sounds like *ot*. Add a particle and you get 옷이, which suddenly sounds like *o-si*, and the *s* is back. If that made you feel like Korean spelling is lying to you, you've met **batchim** (받침).
+If 옷 is spelled with ㅅ, an *s* letter, but sounds like *ot*, and 옷이 suddenly sounds like *o-si*, you've met the part of Korean where most beginners start mispronouncing words they can otherwise read.
 
-Batchim is the consonant at the bottom of a syllable block. It's where most beginners start mispronouncing words they can otherwise read perfectly. The good news is that it follows a small, consistent set of rules, and once you see them the "lies" turn into a pattern.
+**Korean batchim** (받침) is the final consonant at the bottom of a syllable block, like the ㅅ in 옷. Many letters can be written there, but they are pronounced as only seven sounds: [k], [n], [t], [l], [m], [p] and [ng]. When a vowel follows, the original letter moves over and is pronounced in full.
 
 ## The insight: spelling keeps the word, sound keeps it simple
 
 The spelling of a batchim shows you **what the word is**, and the sound shows you **what Korean mouths can do at the end of a syllable**.
 
-At the end of a syllable, Korean allows only **seven** consonant sounds. Many more letters can sit in the batchim slot, but they all get pronounced as one of those seven. The original letter isn't lost, though. It comes back as soon as a vowel follows and gives it somewhere to go.
+At the end of a syllable, Korean allows only **seven** consonant sounds. Article 8 of Korea's [Standard Pronunciation rules (표준 발음법)](https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002), published by the National Institute of Korean Language, states it directly: only ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ and ㅇ are pronounced as final sounds. Many more letters can sit in the batchim slot, but they all get pronounced as one of those seven. The original letter isn't lost, though. It comes back as soon as a vowel follows and gives it somewhere to go.
 
 So you're learning two things: which of the seven sounds each final letter turns into, and when the original letter comes back.
 
 ## The 7 batchim sounds
 
-Here are the seven final sounds, the letters that collapse into each, and a word for each one. Romanization follows the official Revised Romanization of Korean.
+The list below gives the seven final sounds, the letters that collapse into each, and a word for each one. Romanization follows the official [Revised Romanization of Korean](https://www.korean.go.kr/front_eng/roman/roman_01.do).
 
 1. **[k]**: ㄱ, ㅋ, ㄲ. 책 *chaek* (book), 부엌 *bueok* (kitchen), 밖 *bak* (outside)
 2. **[n]**: ㄴ. 산 *san* (mountain), 눈 *nun* (eye, snow)
@@ -46,7 +46,7 @@ The other difference to watch is [l]. A final ㄹ is a clear *l*, with your tong
 
 ## When a vowel follows: the batchim moves over
 
-Here's the rule that "un-lies" 옷이. When a batchim is followed by a syllable starting with the silent **ㅇ**, the final consonant slides over and is pronounced as the first sound of the next syllable. This is called **linking** (연음).
+The rule that "un-lies" 옷이 is called **linking** (연음). When a batchim is followed by a syllable starting with the silent **ㅇ**, the final consonant slides over and is pronounced as the first sound of the next syllable.
 
 What moves is the **original letter**, not the simplified sound:
 
@@ -71,7 +71,7 @@ Which one is pronounced depends on the combination, and some of them have except
 
 ## How to write batchim in a block
 
-Writing it correctly is mostly about **space**. Every syllable block should fill roughly the same square, so a batchim means the top part of the block has to shrink to make room. The stroke order for the whole block stays the same: **initial consonant → vowel → batchim**, top to bottom, left to right. (If you want a refresher on letter-level stroke order, see [Hangul stroke order](/hangul-stroke-order/).)
+Writing batchim correctly is mostly about **space**. Every syllable block should fill roughly the same square, so a batchim means the top part of the block has to shrink to make room. The stroke order for the whole block stays the same: **initial consonant → vowel → batchim**, top to bottom, left to right. (If you want a refresher on letter-level stroke order, see [Hangul stroke order](/hangul-stroke-order/).)
 
 There are three common layouts:
 

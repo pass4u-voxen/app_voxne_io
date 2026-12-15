@@ -3,7 +3,7 @@ title: "How to Write Your Name in Korean: Turning Any Name into Hangul Blocks"
 app: daily_hangul
 targetKeyword: how to write your name in Korean
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-16
 tags: [Hangul, Korean Writing, Korean for Beginners]
 description: "How to write your name in Korean, step by step: match sounds not spellings, build Hangul syllable blocks, and handle tricky letters like R, F and V."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-Writing your own name is usually the first thing anyone wants to do in a new script. It's personal, it's short, and it's the word you'll use most. In Korean it's also a surprisingly good lesson, because getting it right forces you to understand how Hangul actually works.
+Writing your own name is usually the first thing anyone wants to do in a new script, and online converters often hand you a spelling that sounds off, or three different answers for the same name.
 
-The catch: online converters often hand you a spelling that looks fine but sounds off, or give three different answers for the same name. Once you know the handful of rules behind them, you can work out your name yourself and know why it's spelled that way.
+Here is **how to write your name in Korean**: say it aloud, split it into syllables by sound, and map each sound to a Hangul letter. R and L become ㄹ, F becomes ㅍ, V becomes ㅂ, and a syllable that starts with a vowel takes a silent ㅇ. Then stack the letters into syllable blocks, so Michael becomes 마이클.
 
 ## The key idea: Korean spells sounds, not letters
 
@@ -29,7 +29,7 @@ Two structural facts shape everything else:
 
 ## How common English sounds become Hangul
 
-These are the conversions that trip people up most. They follow the general pattern of Korea's official loanword rules, with notes where everyday spelling differs.
+The conversions below are the ones that trip people up most. They follow the general pattern of Korea's official [Loanword Orthography (외래어 표기법)](https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0003), published on the National Institute of Korean Language's site, with notes where everyday spelling differs.
 
 1. **R and L both become ㄹ.** Korean has one letter covering both. *Laura* → 로라, *Ryan* → 라이언, *Paul* → 폴.
 2. **An L between vowels is usually doubled.** *Emily* → 에밀리, *Olivia* → 올리비아. The first ㄹ sits as batchim, the second starts the next block. This keeps the "l" sound from turning into a flapped "r".
@@ -39,7 +39,7 @@ These are the conversions that trip people up most. They follow the general patt
 6. **"Ay" and "eye" sounds split into two vowels.** The "ay" in *Jane* is 에이 (제인), the "i" in *Mike* is 아이 (마이크).
 7. **The "a" in "cat" is ㅐ.** *Sam* → 샘, *Adam* → 애덤, *Daniel* → 대니얼.
 8. **Consonant clusters and final sounds get a ㅡ vowel.** Korean can't stack consonants, so each extra one gets the neutral vowel ㅡ: *Chris* → 크리스, *Grace* → 그레이스, *Mark* → 마크, *James* → 제임스.
-9. **Final N, M, L and NG stay as batchim.** *John* → 존, *Sam* → 샘, *Paul* → 폴. In loanwords only seven consonants are used as finals (ㄱ ㄴ ㄹ ㅁ ㅂ ㅅ ㅇ), and for names you'll mostly see ㄴ, ㄹ, ㅁ and ㅇ.
+9. **Final N, M, L and NG stay as batchim.** *John* → 존, *Sam* → 샘, *Paul* → 폴. The Loanword Orthography allows only seven consonants as finals in loanwords (ㄱ ㄴ ㄹ ㅁ ㅂ ㅅ ㅇ), and for names you'll mostly see ㄴ, ㄹ, ㅁ and ㅇ.
 
 ### When two spellings both exist
 

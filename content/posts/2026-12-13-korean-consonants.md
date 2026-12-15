@@ -3,7 +3,7 @@ title: "Korean Consonants: The 14 Basic Letters, Their Shapes and Sounds"
 app: daily_hangul
 targetKeyword: Korean consonants
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 tags: [Korean Consonants, Hangul, Korean Pronunciation]
 description: "Korean consonants explained: why the 14 letters look the way they do, how to write each one, and why ㄱ, ㄹ and ㅇ change sound by position."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-You look at a Hangul chart and see fourteen consonants: **ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ**. Then you notice the romanization lists **ㄱ** as "g/k" and **ㄹ** as "r/l," and **ㅇ** is apparently both silent and "ng." It starts to look like a list of exceptions.
+A Hangul chart lists fourteen consonants, **ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ**, and romanization like **ㄱ** "g/k," **ㄹ** "r/l" and **ㅇ** "silent/ng" makes them look like a list of exceptions. They aren't.
 
-It isn't. The **Korean consonants** are one of the most logical sets of letters in any writing system. Their shapes come from the mouth, their extra strokes follow a single rule, and the sound changes follow position in the syllable. Learn those three ideas and the fourteen letters mostly sort themselves.
+The 14 basic **Korean consonants** follow three ideas. Five base letters (ㄱ ㄴ ㅁ ㅅ ㅇ) are drawn from the shape of the mouth and throat; adding a stroke gives a stronger or aspirated sound and creates most of the rest; and each letter's sound shifts with its position in the syllable. Only ㄹ sits outside the stroke pattern.
 
 ## The shapes are drawings of your mouth
 
-According to the 15th-century explanation that came with Hangul, the five basic consonants were drawn to show the speech organs making each sound:
+According to the 15th-century explanation that came with Hangul, the five basic consonants were drawn to show the speech organs making each sound. The [National Hangeul Museum](https://www.hangeul.go.kr/lang/en/html/education/Hangeul.do) summarizes it: the five basic consonants "are based on the shapes of their vocal organs":
 
 1. **ㄱ** (g/k): the back of the tongue rising to touch the soft palate, seen from the side.
 2. **ㄴ** (n): the tip of the tongue touching the ridge behind the upper teeth.
@@ -63,13 +63,13 @@ In everyday handwriting, **ㅈ** and **ㅊ** are often written with the top bar 
 
 ## Why the sounds shift: position matters
 
-Here is where the "g/k" confusion comes from. Korean doesn't treat *g* and *k* as two different sounds the way English does. **ㄱ, ㄷ, ㅂ, ㅈ** are each a single sound that comes out a little differently depending on where it lands:
+The "g/k" confusion comes from position in the syllable. Korean doesn't treat *g* and *k* as two different sounds the way English does. **ㄱ, ㄷ, ㅂ, ㅈ** are each a single sound that comes out a little differently depending on where it lands:
 
 - **At the start of a word**, they're unvoiced and lightly breathy. **고기** (meat) starts with something between an English *k* and *g*.
 - **Between two vowels**, they become voiced. The second ㄱ in **고기** sounds like a clear *g*, so you'll hear roughly "ko-gi." The same happens in **바보** (fool): close to "pa-bo."
 - **At the end of a syllable**, they're cut short and not released: **국** (soup) ends with your tongue stopping the air, with no puff after it.
 
-Revised Romanization only partly follows this. It writes **ㄱ** as *g* before a vowel and *k* at the end of a syllable: **고기** is *gogi*, **국** is *guk*. Treat the letters on your chart as hints, not as pronunciation.
+Revised Romanization only partly follows this. According to the [National Institute of Korean Language](https://www.korean.go.kr/front_eng/roman/roman_01.do), ㄱ, ㄷ and ㅂ are written *g*, *d* and *b* before a vowel, and *k*, *t* and *p* before another consonant or as the last sound of a word: **고기** is *gogi*, **국** is *guk*. Treat the letters on your chart as hints, not as pronunciation.
 
 Three more consonants change by position:
 

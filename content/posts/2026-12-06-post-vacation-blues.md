@@ -3,7 +3,7 @@ title: "Post Vacation Blues: Why Coming Home Feels Flat and How to Carry the Tri
 app: paintrip
 targetKeyword: post vacation blues
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-16
 tags: [Post Vacation Blues, Travel, Self-Care]
 description: "Why post vacation blues hit after a good trip, and small, practical ways to land softly and carry a little of the trip into ordinary weeks."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: true
 ---
 
-The suitcase is still half-unpacked on the bedroom floor. Yesterday you were eating breakfast somewhere with a view; this morning it was the same mug, the same commute, an inbox that grew while you were gone. Nothing is actually wrong, and yet everything feels a little gray.
+The suitcase is still half-unpacked, yesterday's breakfast had a view, and this morning it was the same mug, the same commute and an inbox that grew while you were gone.
 
-That flat, deflated feeling has a common name: the **post vacation blues**. It's an everyday experience, not a diagnosis, and it usually fades on its own within days. But it's worth understanding, because the usual reactions (powering through, or immediately booking the next escape) tend to miss what's going on.
+The **post vacation blues** are the flat, deflated mood many people feel in the days after returning from a trip. They are an everyday experience, not a diagnosis, and usually fade on their own within days. They come mostly from contrast: novelty, free time and anticipation all disappear at once, while a backlog of chores arrives.
 
 ## Why a good trip can make home feel worse
 
@@ -22,13 +22,13 @@ The blues aren't a sign that your life is bad. They're mostly a matter of **cont
 
 - **Novelty switches off.** Abroad, nothing was on autopilot: new streets, new food, new sounds. Your attention was awake. At home, the familiar fades into the background again, and the world can seem quieter than it really is.
 - **Your time stops being yours.** On holiday, the day belonged to you. Back home, it's split into obligations again, often more of them than usual because things piled up.
-- **Anticipation is gone.** For weeks, the trip gave you something to look forward to. Many people find the countdown is a big part of the pleasure. Once you're back, that forward pull disappears and nothing has replaced it yet.
+- **Anticipation is gone.** For weeks, the trip gave you something to look forward to. Many people find the countdown is a big part of the pleasure. In a [study of 974 Dutch vacationers](https://pmc.ncbi.nlm.nih.gov/articles/PMC2837207/), people reported higher happiness than non-vacationers before their trip, possibly because they were anticipating it, but generally no difference after it. Once you're back, that forward pull disappears and nothing has replaced it yet.
 - **Your body is still adjusting.** Long travel days, late nights, rich food and, for some, a time-zone shift all leave you tired. Tiredness makes everything look flatter.
 - **The re-entry is crowded.** Laundry, emails, groceries, catch-up conversations: the first days back are often the most demanding of the month.
 
-Seen this way, the feeling makes sense. You went from a period of high novelty, freedom and anticipation straight into one of low novelty, low freedom and a backlog. The drop is real, but it's the drop that hurts, not your ordinary life.
+Seen this way, the feeling makes sense. You went from a period of high novelty, freedom and anticipation straight into one of low novelty, low freedom and a backlog. The drop is real, but it's the drop that hurts, not your ordinary life. A [2009 meta-analysis of vacation studies](https://pubmed.ncbi.nlm.nih.gov/19096200/) found that vacations have small positive effects on health and well-being, but that these effects soon fade out after people go back to work.
 
-That reframes the goal. The answer isn't to escape again as fast as possible. It's to **soften the landing** and then bring back small amounts of what the trip gave you.
+That reframes the goal. The answer isn't to power through, or to book the next escape as fast as possible. It's to **soften the landing** and then bring back small amounts of what the trip gave you.
 
 ## 1. Build a buffer day into the return
 
@@ -74,7 +74,7 @@ Then, if you want, start a single note for the next real trip: one destination, 
 
 ## When it's more than the blues
 
-For most people, post-vacation flatness lifts within a week or two as routines settle. If low mood lasts much longer, gets heavier rather than lighter, or starts affecting sleep, appetite or work, it's worth talking to a doctor or someone you trust. That isn't the blues anymore, and you deserve proper support.
+For most people, post-vacation flatness lifts within a week or two as routines settle. If low mood lasts much longer, gets heavier rather than lighter, or starts affecting sleep, appetite or work, it's worth talking to a doctor or someone you trust. The [NHS](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/) advises seeing a GP if you've had a low mood for more than 2 weeks or are struggling to cope with it. That isn't the blues anymore, and you deserve proper support.
 
 ## A small step for tonight
 

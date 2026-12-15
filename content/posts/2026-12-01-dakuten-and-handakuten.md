@@ -3,7 +3,7 @@ title: "Dakuten and Handakuten: The Two Small Marks That Turn か into が and �
 app: everyday_japanese
 targetKeyword: dakuten and handakuten
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-16
 tags: [Hiragana, Katakana, Beginner Japanese]
 description: "Dakuten and handakuten explained: which kana take them, why は gets both, how to write the marks neatly, and the word pairs where they change meaning."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You've just finished the 46 basic hiragana, you open a beginner reader, and the very first page is full of characters with little ticks and circles in the corner: **が**, **ど**, **ぱ**. It can feel like a second alphabet has been waiting behind the first.
+If you've just finished the 46 basic hiragana and your first reader is full of characters with little ticks and circles in the corner (**が**, **ど**, **ぱ**), you haven't hit a second alphabet: the marks add sounds without adding shapes.
 
-It hasn't. Those marks are **dakuten** and **handakuten**, and they add sounds without adding shapes. Once you see the logic, the whole set takes an afternoon, not a month.
+**Dakuten and handakuten** are two small marks written at the upper right of a kana. Dakuten (゛, two short strokes) voices the consonant, so か becomes が, さ becomes ざ, た becomes だ and は becomes ば. Handakuten (゜, a small circle) appears only on the H row and turns it into P: は becomes ぱ.
 
 ## What the two marks actually do
 
@@ -51,7 +51,7 @@ Three details worth knowing up front:
 
 If dakuten simply voices a sound, you'd expect the H row to become something like a voiced *h*. Instead it becomes **b**, and the circle gives **p**. The two marks don't fit together the way k/g or s/z do.
 
-The usual explanation is historical. Linguists generally agree that the H row was pronounced closer to a **p** sound in early Japanese, then softened over centuries toward *f* and finally *h* (ふ still keeps a breathy *fu*). In that older system, *p* and *b* were a natural pair, just like *k* and *g*. The sounds changed; the writing kept the old family together. You don't need the history to read, but it makes the H row feel less like an exception to memorize.
+The usual explanation is historical. Linguists generally agree that the H row was pronounced closer to a **p** sound in early Japanese, then softened over centuries toward *f* and finally *h* (ふ still keeps a breathy *fu*). In that older system, *p* and *b* were a natural pair, just like *k* and *g*. Reconstructions of [Old Japanese](https://en.wikipedia.org/wiki/Old_Japanese) write this sound as *p*, and there is general agreement that it had become an *f*-like sound by Early Modern Japanese. The sounds changed; the writing kept the old family together. The circle itself came much later: the handakuten was [an innovation by Portuguese Jesuits](https://en.wikipedia.org/wiki/Dakuten_and_handakuten), who used it to mark the *p* sound accurately. You don't need the history to read, but it makes the H row feel less like an exception to memorize.
 
 ## How to write dakuten and handakuten neatly
 
@@ -85,7 +85,7 @@ Rendaku isn't fully predictable, so don't try to apply it as a rule. Just notice
 
 ## How to practice
 
-Because these characters are built on ones you know, the most useful practice is **contrast**: writing the plain and marked versions next to each other so your hand and eye register the difference.
+Because voiced and *p*-sound kana are built on characters you already know, the most useful practice is **contrast**: writing the plain and marked versions next to each other so your hand and eye register the difference.
 
 1. **Write each row in pairs.** か が, き ぎ, く ぐ, and so on. Say each one aloud as you write it.
 2. **Do the H row three ways.** は ば ぱ, ひ び ぴ, ふ ぶ ぷ, へ べ ぺ, ほ ぼ ぽ. This is the row people mix up most.

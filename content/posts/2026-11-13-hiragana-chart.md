@@ -3,7 +3,7 @@ title: "Hiragana Chart: All 46 Characters, How to Read the Grid, and the Order t
 app: everyday_japanese
 targetKeyword: hiragana chart
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-16
 tags: [Hiragana, Japanese Alphabet, Beginner Japanese]
 description: "A complete hiragana chart with romaji, plus how to read the grid, the irregular sounds, dakuten, combinations, and the order to learn them in."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You searched for a **hiragana chart**, so you probably want two things: the full set of characters on one screen, and some idea of what to do with it. A chart is a reference, not a lesson. Stared at, it blurs into 46 squiggles. Read the right way, it's a tidy system that tells you most of what you need to know about Japanese sounds.
+You probably want two things: the full set of characters on one screen, and some idea of what to do with it.
 
-Below is the complete chart, then how to read it, the handful of irregular spots, the extra marks that turn 46 characters into over a hundred sounds, and a sensible order for learning it.
+A **hiragana chart** is a grid of the 46 basic hiragana, with rows by consonant (a, k, s, t, n, h, m, y, r, w, plus ん) and columns by the vowels a, i, u, e, o. Read it by combining row and column: k + a = か *ka*. Learn it row by row, writing each row from memory.
 
 ## The basic hiragana chart
 
@@ -53,7 +53,7 @@ A few cells don't follow the simple consonant + vowel spelling. These are the on
 5. **ん = n**, the only character that is a consonant on its own. It almost never starts a word.
 6. **The R row** is a light tap of the tongue, somewhere between English *r*, *l* and *d*. Don't roll it and don't make it a hard English *r*.
 
-Two everyday quirks also come from grammar rather than the chart: when **は** is the topic particle it's read *wa*, and when **へ** is the direction particle it's read *e*. Everywhere else they're *ha* and *he*.
+Two everyday quirks also come from grammar rather than the chart: when **は** is the topic particle it's read *wa*, and when **へ** is the direction particle it's read *e*. Everywhere else they're *ha* and *he*. Japan's official spelling standard, *Gendai Kanazukai* (Modern Kana Usage), published by the [Agency for Cultural Affairs](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/honbun_dai2.html), lists the particles を, は and へ as special cases whose spelling follows writing convention rather than pronunciation.
 
 ## Beyond the 46: dakuten, handakuten and combinations
 

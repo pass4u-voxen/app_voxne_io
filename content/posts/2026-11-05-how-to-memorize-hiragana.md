@@ -3,7 +3,7 @@ title: "How to Memorize Hiragana: A Recall-First Practice Plan"
 app: everyday_japanese
 targetKeyword: how to memorize hiragana
 date: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-16
 tags: [Hiragana, Japanese Learning, Study Methods]
 description: "Learn how to memorize hiragana with small character groups, active recall, writing from memory, and a realistic seven-day practice plan."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can recognize あ when it appears on a chart, but when someone asks you to write *a* without looking, your mind goes blank. Or you know a character during practice and forget it the next morning. If you're trying to figure out **how to memorize hiragana**, the missing step may be recall—not another hour staring at the chart.
+You can recognize あ on a chart, but when someone asks you to write *a* without looking, your mind goes blank.
 
-Hiragana has 46 basic characters. That number is manageable when you learn in small groups and test what you can produce **without a prompt showing the answer**. You don't need to rush through all 46 in one sitting.
+If you're wondering **how to memorize hiragana**, use recall-first practice: learn the 46 basic characters in small groups of about five, starting with あいうえお, then hide the chart and write each character from its sound **without a prompt showing the answer**. Check, fix misses, and review earlier rows before adding new ones. You don't need all 46 in one sitting.
 
 ## Recognition is not the same as remembering
 
@@ -56,7 +56,7 @@ But a mnemonic is a bridge, not the destination. Once a cue helps you recall a c
 
 ## Write from memory rather than copying repeatedly
 
-Copying a row neatly can feel productive, but it is possible to copy something many times without being able to retrieve it later. Use a simple **look–hide–write–check** cycle:
+Copying a row neatly can feel productive, but it is possible to copy something many times without being able to retrieve it later. In a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who practiced recalling material retained substantially more on tests two days and one week later than students who restudied it, even though restudying made them more confident. Use a simple **look–hide–write–check** cycle:
 
 1. Look closely at a character and its sound.
 2. Hide the reference.
@@ -64,7 +64,7 @@ Copying a row neatly can feel productive, but it is possible to copy something m
 4. Compare your attempt with the model.
 5. Correct the shape and try again after two other characters.
 
-Writing can help you notice small differences between shapes. If you're new to handwriting, use a stroke-order reference as you learn the correct form; don't assume your remembered shape has the correct stroke sequence.
+Writing can help you notice small differences between shapes. In one [study of preschool children (Longcamp et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/15823243/), the older children who learned letters by handwriting later recognized them better than those who learned by typing. If you're new to handwriting, use a stroke-order reference as you learn the correct form; don't assume your remembered shape has the correct stroke sequence.
 
 If you want a more detailed introduction to practicing Japanese by hand, see [how to learn Japanese by writing](/how-to-learn-japanese-by-writing/). For character formation specifically, see the [hiragana stroke-order guide](/hiragana-stroke-order/).
 
@@ -94,7 +94,7 @@ Avoid trying to guess the meaning of unfamiliar words solely from their sounds. 
 
 ## A flexible seven-day hiragana practice plan
 
-This is a **practice schedule, not a promise of mastery in seven days**. Take longer if you need it.
+The plan below is a **practice schedule, not a promise of mastery in seven days**. Take longer if you need it.
 
 | Day | Main task | Quick review |
 | --- | --- | --- |

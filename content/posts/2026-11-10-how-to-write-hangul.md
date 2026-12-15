@@ -3,7 +3,7 @@ title: "How to Write Hangul: Build Korean Syllable Blocks Step by Step"
 app: daily_hangul
 targetKeyword: how to write Hangul
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-16
 tags: [Hangul, Korean Writing, Beginners]
 description: "Learn how to write Hangul by arranging consonants and vowels into Korean syllable blocks, placing final consonants, and checking common beginner mistakes."
 cover:
@@ -12,13 +12,13 @@ lang: en
 draft: false
 ---
 
-If you can name a few Korean letters but still write them in a straight line, you're missing the most important part of **how to write Hangul**: Korean letters are grouped into **syllable blocks**. Each block represents one syllable. Once you understand where the pieces go, writing simple Korean words becomes much less mysterious.
+If you can name a few Korean letters but still write them in a straight line, you're missing the most important step.
 
-You don't need beautiful handwriting to begin. You need to recognize the letters, place them correctly, and check what you've written.
+Learning **how to write Hangul** means grouping letters into **syllable blocks**, one per syllable: write the initial consonant, place vertical vowels such as ㅏ to its right and horizontal vowels such as ㅗ below it, and put any final consonant (batchim) at the bottom. A syllable that starts with a vowel begins with a silent ㅇ, as in 아.
 
 ## The basic rule: one block per syllable
 
-English puts letters next to each other. Hangul groups letters into square-shaped units. A syllable usually begins with a consonant and includes a vowel; some syllables also have a final consonant.
+English puts letters next to each other. Hangul groups letters into square-shaped units. According to the [National Institute of Korean Language](https://www.korean.go.kr/eng_hangeul/principle/001.html), Hangul is a phonemic writing system "uniquely designed to combine consonant letters and vowel letters into syllabic units," so the word 꿀벌 (bee) is written 꿀벌, not ㄲㅜㄹㅂㅓㄹ. A syllable usually begins with a consonant and includes a vowel; some syllables also have a final consonant.
 
 Compare these examples:
 
@@ -31,7 +31,7 @@ Compare these examples:
 
 The sound labels are only rough guides. Korean pronunciation does not always map neatly onto English letters.
 
-The first thing to practice is **building a whole block**, not writing disconnected symbols across the page.
+You don't need beautiful handwriting to begin. You need to recognize the letters, place them correctly, and check what you've written. The first thing to practice is **building a whole block**, not writing disconnected symbols across the page.
 
 ## Step 1: Put vertical vowels on the right
 

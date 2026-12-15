@@ -3,7 +3,7 @@ title: "How to Learn Korean by Writing: A 15-Minute Hangul Routine"
 app: daily_hangul
 targetKeyword: how to learn Korean by writing
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-16
 tags: [Learn Korean, Hangul, Handwriting]
 description: "Wondering how to learn Korean by writing? Use this 15-minute Hangul routine to build syllable blocks, recall letters, and practice words."
 cover:
@@ -12,9 +12,9 @@ lang: en
 draft: false
 ---
 
-You can recognize a few Korean letters on a chart, but when you try to write a word without looking, the shapes disappear. Or you can read **가** on your phone yet have no idea how to put it on paper. If that sounds familiar, here's **how to learn Korean by writing**—without copying entire pages or memorizing a huge chart first.
+You can read **가** on your phone, but when you try to write a Korean word without looking, the shapes disappear.
 
-The key is to move between three actions: **look, write, and recall**. Copying gives you a starting point; recalling the shape without the example tells you what you actually remember.
+**How to learn Korean by writing** comes down to one loop: **look, write, recall**. Practice a few Hangul letters at a time in correct stroke order, combine them into syllable blocks such as 가 and 고, then hide the example and write each one from memory. Fifteen minutes a day is enough; there's no need to copy entire pages.
 
 ## First, understand what you're writing
 
@@ -22,7 +22,7 @@ Hangul is the Korean writing system. Its letters are arranged into **syllable bl
 
 Start with a few basic pieces:
 
-- **ㄱ** is a consonant often romanized as *g* or *k*, depending on context.
+- **ㄱ** is a consonant often romanized as *g* or *k*, depending on context. Under the [Revised Romanization of Korean](https://www.korean.go.kr/front_eng/roman/roman_01.do) from the National Institute of Korean Language, it is written *g* before a vowel and *k* before a consonant or at the end of a word.
 - **ㄴ** is a consonant usually romanized as *n*.
 - **ㅏ** is a vowel romanized as *a*.
 - **ㅗ** is a vowel romanized as *o*.
@@ -83,7 +83,7 @@ Write a word while looking, then cover it and write it again. Afterward, check e
 
 ## A realistic 15-minute practice plan
 
-Here's a short routine you can repeat without turning Korean study into another long task:
+The following 15-minute routine is short enough to repeat without turning Korean study into another long task:
 
 1. **Minutes 0–3 — Review.** Write yesterday's two hardest letters from memory before opening a chart.
 2. **Minutes 3–7 — Learn.** Practice two new letters with their proper stroke order.
@@ -103,7 +103,7 @@ Use a three-pass sequence instead:
 - **Copy once** while looking at the finished letter.
 - **Recall once** with the reference hidden.
 
-If recall fails, return to the example and try again. That is not a setback; it is the information you needed from the exercise.
+If recall fails, return to the example and try again. That is not a setback; it is the information you needed from the exercise. Memory research supports the recall step: in a [2006 study by Roediger and Karpicke](https://pubmed.ncbi.nlm.nih.gov/16507066/), students who practiced recalling prose passages retained substantially more two days and a week later than students who only restudied them.
 
 You can do this on paper, on a tablet, or on a phone that supports handwriting. Choose the format that makes it easiest to practice consistently.
 

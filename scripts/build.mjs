@@ -126,7 +126,7 @@ ${analyticsHtml}${gaHtml}
 <footer class="site"><div class="wrap">
 <span>© ${new Date().getFullYear()} VOXEN</span>
 <a href="https://voxen.io">voxen.io</a><a href="https://hompy.voxen.io">hompy</a>
-<a class="sp" href="/feed.xml">RSS</a><a href="/sitemap.xml">Sitemap</a>
+<a href="/about/">About</a><a class="sp" href="/feed.xml">RSS</a><a href="/sitemap.xml">Sitemap</a>
 </div></footer>
 </body></html>`;
 }
@@ -156,26 +156,45 @@ function insertMidBanner(html, banner) {
   return html.slice(0, at) + banner + "\n" + html.slice(at);
 }
 
+// ---------- entities (one @graph, stable @id) ----------
+const ORG_ID = cfg.base + "/#organization";
+const SITE_ID = cfg.base + "/#website";
+const person = cfg.authorPerson && cfg.authorPerson.name ? cfg.authorPerson : null;
+const PERSON_ID = person ? cfg.base + "/about/#person" : null;
+const orgNode = {
+  "@type": "Organization", "@id": ORG_ID, name: cfg.author, url: "https://voxen.io",
+  ...(cfg.orgSameAs?.length ? { sameAs: cfg.orgSameAs } : {}),
+};
+const siteNode = {
+  "@type": "WebSite", "@id": SITE_ID, url: cfg.base + "/", name: cfg.brand,
+  description: cfg.description, inLanguage: cfg.lang, publisher: { "@id": ORG_ID },
+};
+const personNode = person ? {
+  "@type": "Person", "@id": PERSON_ID, name: person.name, url: abs("/about/"),
+  ...(person.jobTitle ? { jobTitle: person.jobTitle } : {}),
+  worksFor: { "@id": ORG_ID }, ...(person.sameAs?.length ? { sameAs: person.sameAs } : {}),
+} : null;
+const graph = (...nodes) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": [orgNode, siteNode, ...(personNode ? [personNode] : []), ...nodes] })}</script>`;
+
 // ---------- pages ----------
 function renderPost(p) {
   const app = p.app && appBySlug[p.app];
   const canonical = abs(p.url);
   const ld = [{
-    "@context": "https://schema.org", "@type": "BlogPosting",
+    "@type": "BlogPosting", "@id": canonical + "#article", isPartOf: { "@id": SITE_ID },
     headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated,
-    author: { "@type": "Organization", name: cfg.author, url: "https://voxen.io" },
-    publisher: { "@type": "Organization", name: cfg.author, url: "https://voxen.io" },
+    author: { "@id": PERSON_ID || ORG_ID }, publisher: { "@id": ORG_ID },
     mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
-    image: abs(p.cover || cfg.defaultOgImage), inLanguage: cfg.lang,
+    image: abs(p.cover || cfg.defaultOgImage), inLanguage: p.lang,
   }];
   const crumbItems = [{ name: "Home", item: cfg.base + "/" }];
   if (app) crumbItems.push({ name: app.name, item: abs(`/apps/${app.slug}/`) });
   crumbItems.push({ name: p.title, item: canonical });
   ld.push({
-    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    "@type": "BreadcrumbList",
     itemListElement: crumbItems.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })),
   });
-  const headExtra = ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("");
+  const headExtra = graph(...ld);
   const related = p.app ? posts.filter((q) => q.app === p.app && q.slug !== p.slug).slice(0, 3) : [];
   const storeBadges = app ? [
     app.links?.android && `<a class="badge" data-app="${esc(app.slug)}" data-store="google_play" data-slug="${esc(p.slug)}" data-placement="PLACEMENT" href="${esc(app.links.android)}" target="_blank" rel="noopener" aria-label="Get ${esc(app.name)} on Google Play"><img src="/assets/badges/google-play.png" alt="Get it on Google Play" height="40" width="134" loading="lazy"></a>`,
@@ -189,7 +208,7 @@ function renderPost(p) {
   const contentHtml = insertMidBanner(p.html.replace(/\{\{\s*cta\s*\}\}\s*/g, ""), bannerHtml.replace(/PLACEMENT/g, "mid"));
   const body = `<article class="post">
 <p class="crumb"><a href="/">Home</a>${app ? ` · <a href="/apps/${app.slug}/">${esc(app.name)}</a>` : ""}</p>
-<div class="meta">${app ? `<span class="tag">${esc(app.name)}</span>` : ""}<span>${fmtDate(p.date)}</span>${p.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>
+<div class="meta">${app ? `<span class="tag">${esc(app.name)}</span>` : ""}<span><time datetime="${p.date}">${fmtDate(p.date)}</time></span>${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time></span>` : ""}<span>By <a href="/about/">${esc(person ? person.name : cfg.author)}</a></span>${p.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>
 <h1>${esc(p.title)}</h1>
 ${p.description ? `<p class="lede">${esc(p.description)}</p>` : ""}
 ${p.cover ? `<figure class="cover"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt)}" width="1200" height="675">${p.credit ? `<figcaption>Photo by <a href="${esc(p.credit.photographerUrl)}" target="_blank" rel="noopener">${esc(p.credit.photographer)}</a> on <a href="${esc(p.credit.unsplashUrl)}" target="_blank" rel="noopener">Unsplash</a></figcaption>` : ""}</figure>` : ""}
@@ -213,13 +232,12 @@ ${chips ? `<div class="chips">${chips}</div>` : ""}
 </section>
 <section class="list">${posts.length ? posts.map(postCard).join("") : `<p class="empty">First post coming soon.</p>`}</section>`;
   const ld = {
-    "@context": "https://schema.org", "@type": "Blog", name: cfg.brand, url: cfg.base + "/",
-    description: cfg.description, inLanguage: cfg.lang,
-    publisher: { "@type": "Organization", name: cfg.author, url: "https://voxen.io" },
+    "@type": "Blog", "@id": cfg.base + "/#blog", name: cfg.brand, url: cfg.base + "/",
+    description: cfg.description, inLanguage: cfg.lang, isPartOf: { "@id": SITE_ID }, publisher: { "@id": ORG_ID },
   };
   write("index.html", layout({
     title: cfg.title, description: cfg.description, canonical: cfg.base + "/",
-    headExtra: `<script type="application/ld+json">${JSON.stringify(ld)}</script>`, body,
+    headExtra: graph(ld), body,
   }));
 }
 
@@ -234,17 +252,44 @@ function renderAppArchive(app) {
 </section>
 <section class="list"><p class="crumb"><a href="/">Home</a> · ${esc(app.name)} · ${list.length} ${list.length === 1 ? "post" : "posts"}</p>${list.map(postCard).join("")}</section>`;
   const ld = {
-    "@context": "https://schema.org", "@type": "CollectionPage", name: `${app.name} — Devlog`,
+    "@type": "CollectionPage", "@id": canonical, name: `${app.name} — Devlog`, isPartOf: { "@id": SITE_ID },
     url: canonical, description: app.summary || app.tagline || "", inLanguage: cfg.lang,
   };
   write(`apps/${app.slug}/index.html`, layout({
     title: `${app.name} Devlog — ${cfg.brand}`, description: app.summary || app.tagline || cfg.description,
-    canonical, headExtra: `<script type="application/ld+json">${JSON.stringify(ld)}</script>`, body,
+    canonical, headExtra: graph(ld), body,
   }));
 }
 
+// Entity home: who runs the site, what it covers, how articles are written and updated.
+function renderAbout() {
+  const canonical = abs("/about/");
+  const liveApps = appsReg.filter((a) => posts.some((p) => p.app === a.slug));
+  const body = `<article class="post">
+<p class="crumb"><a href="/">Home</a> · About</p>
+<h1>About ${esc(cfg.brand)}</h1>
+<div class="content">
+<p><strong>${esc(cfg.brand)}</strong> (app.voxen.io) is the English blog of <a href="https://voxen.io">VOXEN</a>, which makes mobile apps and games. It publishes practical guides on the topics our apps touch: learning to write Korean and Japanese by hand, coloring and calm hobbies, travel, and tactics RPGs.${person ? ` Articles are written by ${esc(person.name)}${person.jobTitle ? `, ${esc(person.jobTitle)}` : ""}.` : ""}</p>
+<h2>How articles are written</h2>
+<ul>
+<li>Each article answers one real search question directly, near the top.</li>
+<li>Facts such as stroke order, romanization and history are checked against primary references, which are linked in the text.</li>
+<li>We do not invent statistics, studies or reviews. Wellness topics stay everyday and non-clinical.</li>
+<li>Articles are about the topic, not about our apps. App banners on a page are clearly separated from the article.</li>
+<li>When an article is substantially revised, its “Updated” date changes. Dates are never changed without a content change.</li>
+</ul>
+<h2>Our apps</h2>
+<ul>${liveApps.map((a) => `<li><a href="/apps/${a.slug}/">${esc(a.name)}</a>${a.tagline ? ` — ${esc(a.tagline)}` : ""}</li>`).join("")}</ul>
+<h2>Elsewhere</h2>
+<ul><li><a href="https://voxen.io">voxen.io</a></li>${(cfg.orgSameAs || []).map((u) => `<li><a href="${esc(u)}">${esc(u.replace(/^https?:\/\//, ""))}</a></li>`).join("")}</ul>
+</div></article>`;
+  const ld = { "@type": "AboutPage", "@id": canonical, url: canonical, name: `About ${cfg.brand}`, isPartOf: { "@id": SITE_ID }, about: { "@id": ORG_ID } };
+  write("about/index.html", layout({ title: `About — ${cfg.brand}`, description: `Who writes ${cfg.brand} and how articles are researched and updated.`, canonical, headExtra: graph(ld), body }));
+}
+
 function renderSitemap() {
-  const urls = [{ loc: cfg.base + "/", lastmod: posts[0]?.updated }];
+  const latest = posts.map((p) => p.updated).sort().at(-1);
+  const urls = [{ loc: cfg.base + "/", lastmod: latest }, { loc: abs("/about/"), lastmod: latest }];
   for (const a of appsReg) if (posts.some((p) => p.app === a.slug)) {
     const last = posts.filter((p) => p.app === a.slug)[0];
     urls.push({ loc: abs(`/apps/${a.slug}/`), lastmod: last.updated });
@@ -291,11 +336,13 @@ copyDir(path.join(ROOT, "assets"), path.join(SITE, "assets"));
 posts.forEach(renderPost);
 appsReg.forEach(renderAppArchive);
 renderHome();
+renderAbout();
 renderSitemap();
 renderFeed();
 render404();
 write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${cfg.base}/sitemap.xml\n`);
 write("CNAME", cfg.cname + "\n");
+if (cfg.indexNowKey) write(`${cfg.indexNowKey}.txt`, cfg.indexNowKey);
 write("llms.txt", `# ${cfg.brand}\n${cfg.description}\n${cfg.base}\n`);
 
 console.log(`✓ 빌드 완료 — 글 ${posts.length}개, 앱 ${appsReg.length}개 → site/`);
