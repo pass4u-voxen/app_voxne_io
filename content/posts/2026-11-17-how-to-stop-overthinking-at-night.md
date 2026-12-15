@@ -9,7 +9,7 @@ description: "Wondering how to stop overthinking at night? Why thoughts get loud
 cover:
 coverQuery: notepad pen nightstand
 lang: en
-draft: true
+draft: false
 ---
 
 You turn off the light, and your mind replays this afternoon's conversation, an unanswered email, and something awkward you said three years ago.

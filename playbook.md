@@ -87,7 +87,7 @@ The `app` field only decides which banner shows. Choose it by topic fit.
 → Topics: stress relief, self‑care, relaxing hobbies, coloring for adults, wanderlust, travel from home.
 → ⚠️ **YMYL / mental wellness.** Frame as *relaxation / stress relief / a calming hobby*. **Never** medical claims (no "treats anxiety/depression"). No guarantees.
 
-**brawlcoloring** — ⛔ **STOPPED: do not write any new posts for this app, not even for a new Brawler/update, and do not use it as the `app` field.** Its keywords are `status: "paused"`. Existing posts stay as they are. (Kept for reference:) Brawl Stars Coloring, a fan app where kids color Brawlers (and learn them). Audience: kids who love Brawl Stars + their parents.
+**brawlcoloring** — ⛔ **PERMANENTLY STOPPED. Never write, publish or revise any article about Brawl Stars, Brawlers or Supercell, for any app, from any keyword source (seed.json or Search Console opportunities), not even for a new Brawler/update. Never use `brawlcoloring` as the `app` field.** Its keywords are `status: "paused"`. The Brawl Stars articles were deleted on 2026‑12‑16; do not recreate them. (Kept for reference:) Brawl Stars Coloring, a fan app where kids color Brawlers (and learn them). Audience: kids who love Brawl Stars + their parents.
 → Topics: coloring for kids, child development through play, screen time, kids and their favorite characters. **Seasonal:** when a new Brawler/update drops, that's the best traffic.
 → ⚠️ **Trademark.** Fan‑made only. Never imply official affiliation or endorsement by Supercell.
 
@@ -111,8 +111,7 @@ The two "writing" apps share a theme the articles can lean on: *you don't really
 
 Default is `draft: false` (publishes immediately). Set `draft: true` and let a human flip it when the topic is sensitive and worth a second look:
 - **paintrip** posts that touch stress/anxiety/mood (YMYL) — safest to review.
-- **brawlcoloring** posts naming Supercell/Brawl Stars heavily (trademark).
-If unsure, default to publishing; these two niches are the only ones that benefit from a review pass.
+If unsure, default to publishing; this niche is the only one that benefits from a review pass.
 
 ---
 
@@ -128,4 +127,4 @@ The seed queue covers the first weeks. Every day at 17:00 KST a GitHub Action re
 - `gap` — the query gets impressions but zero clicks, ranking beyond page 3. Nobody has answered it yet: write a dedicated article that answers that exact query (this is the main play).
 - `rank_push` — ranks 10–30. If an existing post already targets it, improve that post instead of writing a new one; otherwise write a dedicated article.
 - `ctr_fix` — top 10 but CTR < 2%: rewrite that page's title and description. Not a new post.
-Pick the highest‑impression `gap`/`rank_push` whose intent isn't already covered, and still rotate apps.
+Pick the highest‑impression `gap`/`rank_push` whose intent isn't already covered, and still rotate apps. **Skip any query mentioning Brawl Stars, Brawlers or Supercell**, even if it is the top opportunity.
