@@ -62,6 +62,15 @@
     "photographerUrl": "https://unsplash.com/@silverkblack?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/people-talking-at-cafe-wooden-table-_9rMpg5aI8k?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "cozy-winter-activities": {
+    "query": "hot cocoa snowy window",
+    "id": "hTyTa69TSg4",
+    "raw": "https://images.unsplash.com/photo-1584392480816-eaad92a75e60",
+    "alt": "person in brown jacket standing on snow covered ground during daytime",
+    "photographer": "Theodor Vasile",
+    "photographerUrl": "https://unsplash.com/@theodorrr?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/person-in-brown-jacket-standing-on-snow-covered-ground-during-daytime-hTyTa69TSg4?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "dakuten-and-handakuten": {
     "query": "hiragana worksheet pencil",
     "id": "X08CpWnZtWY",
