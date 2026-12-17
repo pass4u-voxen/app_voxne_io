@@ -332,6 +332,15 @@
     "photographerUrl": "https://unsplash.com/@kellysikkema?utm_source=voxen_dev_blog&utm_medium=referral",
     "unsplashUrl": "https://unsplash.com/photos/space-gray-ipad-with-apple-pencil-with-white-and-black-pinstriped-background-4xHgz_ZllQs?utm_source=voxen_dev_blog&utm_medium=referral"
   },
+  "korean-numbers": {
+    "query": "traditional market price tags",
+    "id": "OkqCbstpHY8",
+    "raw": "https://images.unsplash.com/photo-1780295860330-333b991982dd",
+    "alt": "A vibrant street stand selling fresh fruits and vegetables",
+    "photographer": "Margo Evardson",
+    "photographerUrl": "https://unsplash.com/@stadinstudio?utm_source=voxen_dev_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-vibrant-street-stand-selling-fresh-fruits-and-vegetables-OkqCbstpHY8?utm_source=voxen_dev_blog&utm_medium=referral"
+  },
   "korean-syllable-blocks": {
     "query": "wooden letter tiles table",
     "id": "1bTDrEEhqig",
