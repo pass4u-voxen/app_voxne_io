@@ -720,7 +720,7 @@
               "kw": "Korean numbers",
               "type": "info",
               "priority": 1,
-              "status": "queued",
+              "status": "used",
               "angle": "native vs Sino-Korean systems, when to use which, writing them out"
             },
             {
